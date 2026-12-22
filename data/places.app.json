@@ -2241,5 +2241,27 @@
   "category": "sight",
   "status": "been",
   "info": "біля Hala Stulecia"
+ },
+ {
+  "id": 222,
+  "country": "Угорщина",
+  "city": "Budapest",
+  "name": "ZOO Café",
+  "category": "cafe",
+  "info": "кафе з тваринами: морські свинки, шиншили, кролики, рептилії; краще бронювати",
+  "address": "Fejér György utca 3",
+  "lat": 47.4895111,
+  "lon": 19.0584608
+ },
+ {
+  "id": 223,
+  "country": "Угорщина",
+  "city": "Budapest",
+  "name": "Vasmacska KávéZoo",
+  "category": "cafe",
+  "info": "кафе з тваринами: морські свинки, шиншили, кролики",
+  "address": "Laktanya utca 3",
+  "lat": 47.5420566,
+  "lon": 19.0459143
  }
 ]
