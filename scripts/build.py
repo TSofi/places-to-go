@@ -40,6 +40,13 @@ P[15]["check"] = "в Одесі кілька «Лагун», імовірно ц
 P[111].update(name="AnonymouS Shrink's Office", check="")
 P[60]["info"] = "міст розібрали, його вже немає"
 P[40].update(status="been", comment="свежая выпечка; сподобалося")   # said in chat
+# Decided in chat, Dec 2026. The rows stay in places.psv because ids are row numbers.
+P[21]["status"] = "no"
+P[221].update(status="been", info="біля Hala Stulecia", check="")
+P[153].update(lat=47.38263, lon=10.96431, check=""); P[153].pop("approx", None)
+for o in P.values():
+    if o["city"] in ("Genève", "Milano") and not o["status"]: o["status"] = "no"
+for i in (15, 33, 24, 84, 85, 87, 91, 93): del P[i]   # Laguna Beach, Candy Bar; closed or probably closed
 keep = ("id","country","city","name","category","status","comment","info","address","check","lat","lon","approx")
 out = [{k: o[k] for k in keep if o.get(k) not in (None, "")} for o in P.values()]
 (d/"places.app.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), "utf-8")

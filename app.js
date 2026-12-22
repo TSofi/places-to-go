@@ -16,8 +16,8 @@ const CATS = {
   hotel:['🛏️','Готелі','готель отель житло hotel hotels stay'],
   other:['📍','Інше','інше other parking паркінг'],
 };
-const STATUS = { '':'Не була', want:'Хочу піти', been:'Була', avoid:'Не сподобалось' };
-const STATUS_EN = { '':'not visited', want:'want to go wishlist', been:'visited been', avoid:'disliked avoid' };
+const STATUS = { '':'Без статусу', no:'Не була', want:'Хочу піти', been:'Була', avoid:'Не сподобалось' };
+const STATUS_EN = { '':'no status', no:'not visited', want:'want to go wishlist', been:'visited been', avoid:'disliked avoid' };
 // country: [code on the map, English name, other words]
 const COUNTRY = {
   'Австрія':['AT','Austria','Австрия'], 'Польща':['PL','Poland','Польша Polska'], 'Україна':['UA','Ukraine','Украина'], 'Швейцарія':['CH','Switzerland','Швейцария'],

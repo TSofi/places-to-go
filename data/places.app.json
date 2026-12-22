@@ -147,19 +147,6 @@
   "lon": 30.53014
  },
  {
-  "id": 15,
-  "country": "Україна",
-  "city": "Одеса",
-  "name": "Laguna Beach",
-  "category": "beach",
-  "info": "працює влітку",
-  "address": "Французький бульвар 85/1",
-  "check": "в Одесі кілька «Лагун», імовірно ця",
-  "lat": 46.44553,
-  "lon": 30.76653,
-  "approx": true
- },
- {
   "id": 16,
   "country": "Україна",
   "city": "Одеса",
@@ -219,6 +206,7 @@
   "city": "Кривий Ріг",
   "name": "Grace",
   "category": "food",
+  "status": "no",
   "comment": "лакшкри стайл. Сердземноморська плюс паста"
  },
  {
@@ -242,18 +230,6 @@
   "comment": "выпечка (не особо вкусно)",
   "lat": 51.1054612,
   "lon": 17.0118321
- },
- {
-  "id": 24,
-  "country": "Польща",
-  "city": "Wrocław",
-  "name": "Bento Cake & Kawa",
-  "category": "sweets",
-  "comment": "чизкейк отмачивает в шоколаде и подают как мороженое",
-  "info": "можливо, вже зачинено",
-  "address": "Rzeźnicza 34",
-  "lat": 51.11035,
-  "lon": 17.02782
  },
  {
   "id": 25,
@@ -342,15 +318,6 @@
   "address": "Rynek 51",
   "lat": 51.11095,
   "lon": 17.03232
- },
- {
-  "id": 33,
-  "country": "Польща",
-  "city": "Wrocław",
-  "name": "Candy Bar",
-  "category": "sweets",
-  "status": "want",
-  "comment": "не перевіряла"
  },
  {
   "id": 34,
@@ -868,29 +835,6 @@
   "lon": 21.021022
  },
  {
-  "id": 84,
-  "country": "Польща",
-  "city": "Warszawa",
-  "name": "Lulu Bar",
-  "category": "bar",
-  "info": "схоже, зачинено",
-  "address": "Poznańska 7",
-  "lat": 52.2239,
-  "lon": 21.01234
- },
- {
-  "id": 85,
-  "country": "Польща",
-  "city": "Warszawa",
-  "name": "Paloma Inn",
-  "category": "food",
-  "comment": "restaurant",
-  "info": "схоже, зачинено",
-  "address": "Poznańska 21",
-  "lat": 52.22606,
-  "lon": 21.01118
- },
- {
   "id": 86,
   "country": "Польща",
   "city": "Warszawa",
@@ -901,18 +845,6 @@
   "address": "Aleje Jerozolimskie 65/79",
   "lat": 52.2276,
   "lon": 21.00426
- },
- {
-  "id": 87,
-  "country": "Польща",
-  "city": "Warszawa",
-  "name": "Polska Różana",
-  "category": "food",
-  "comment": "restaurant",
-  "info": "зачинено з червня 2025, переїхали в Konstancin",
-  "address": "Chocimska 7",
-  "lat": 52.2084,
-  "lon": 21.02348
  },
  {
   "id": 88,
@@ -946,18 +878,6 @@
   "lon": 20.9921516
  },
  {
-  "id": 91,
-  "country": "Польща",
-  "city": "Warszawa",
-  "name": "SLA",
-  "category": "bar",
-  "comment": "bar",
-  "info": "схоже, зачинено",
-  "address": "Świętokrzyska 3",
-  "lat": 52.23694,
-  "lon": 21.01849
- },
- {
   "id": 92,
   "country": "Польща",
   "city": "Warszawa",
@@ -968,17 +888,6 @@
   "address": "Rondo Daszyńskiego 2",
   "lat": 52.22923,
   "lon": 20.9845
- },
- {
-  "id": 93,
-  "country": "Польща",
-  "city": "Warszawa",
-  "name": "Nest Cafe",
-  "category": "cafe",
-  "info": "The Nest; можливо, вже зачинено",
-  "address": "Piękna 49",
-  "lat": 52.22278,
-  "lon": 21.01049
  },
  {
   "id": 94,
@@ -1261,6 +1170,7 @@
   "city": "Genève",
   "name": "Beau Coffee",
   "category": "cafe",
+  "status": "no",
   "comment": "Coffee/ matcha",
   "lat": 46.1957459,
   "lon": 6.1569165
@@ -1271,6 +1181,7 @@
   "city": "Genève",
   "name": "Mame",
   "category": "cafe",
+  "status": "no",
   "comment": "Coffee/ matcha",
   "lat": 46.2072432,
   "lon": 6.1400021
@@ -1281,6 +1192,7 @@
   "city": "Genève",
   "name": "My Little Cup",
   "category": "cafe",
+  "status": "no",
   "comment": "Coffee/ matcha",
   "lat": 46.203532,
   "lon": 6.1574001
@@ -1291,6 +1203,7 @@
   "city": "Genève",
   "name": "Oh Martine",
   "category": "cafe",
+  "status": "no",
   "comment": "Coffee/ matcha",
   "lat": 46.2111562,
   "lon": 6.1420403
@@ -1301,6 +1214,7 @@
   "city": "Genève",
   "name": "Pages & Sips",
   "category": "cafe",
+  "status": "no",
   "comment": "Coffee/ matcha",
   "lat": 46.2013951,
   "lon": 6.1467234
@@ -1311,6 +1225,7 @@
   "city": "Genève",
   "name": "La Bastide",
   "category": "cafe",
+  "status": "no",
   "comment": "Coffee/ matcha",
   "lat": 46.2021722,
   "lon": 6.1450494
@@ -1321,6 +1236,7 @@
   "city": "Genève",
   "name": "Les Petites Artisanes",
   "category": "cafe",
+  "status": "no",
   "comment": "Coffee/ matcha",
   "lat": 46.1946288,
   "lon": 6.1475126
@@ -1331,6 +1247,7 @@
   "city": "Genève",
   "name": "Le Loti",
   "category": "food",
+  "status": "no",
   "lat": 46.2504517,
   "lon": 6.1496802
  },
@@ -1340,6 +1257,7 @@
   "city": "Genève",
   "name": "Bleu Nuit",
   "category": "food",
+  "status": "no",
   "lat": 46.2003871,
   "lon": 6.1392706
  },
@@ -1349,6 +1267,7 @@
   "city": "Genève",
   "name": "Bombar",
   "category": "food",
+  "status": "no",
   "lat": 46.1918257,
   "lon": 6.1444585
  },
@@ -1358,6 +1277,7 @@
   "city": "Genève",
   "name": "Four Seasons",
   "category": "food",
+  "status": "no",
   "comment": "breakfast & lunch",
   "lat": 46.2070338,
   "lon": 6.1469866
@@ -1368,6 +1288,7 @@
   "city": "Genève",
   "name": "Izumi",
   "category": "food",
+  "status": "no",
   "lat": 46.2069902,
   "lon": 6.1470892
  },
@@ -1377,6 +1298,7 @@
   "city": "Genève",
   "name": "Inda Bar",
   "category": "food",
+  "status": "no",
   "address": "Rue Henri-Blanvalet 23",
   "lat": 46.20355,
   "lon": 6.15918
@@ -1387,6 +1309,7 @@
   "city": "Genève",
   "name": "Sauvage",
   "category": "food",
+  "status": "no",
   "lat": 46.1942361,
   "lon": 6.1422208
  },
@@ -1396,6 +1319,7 @@
   "city": "Genève",
   "name": "Lou One Windows",
   "category": "food",
+  "status": "no",
   "info": "у Fairmont Grand Hotel",
   "address": "Quai du Mont-Blanc 19",
   "lat": 46.2103,
@@ -1407,6 +1331,7 @@
   "city": "Genève",
   "name": "Kakinuma",
   "category": "food",
+  "status": "no",
   "lat": 46.2027011,
   "lon": 6.1576664
  },
@@ -1416,6 +1341,7 @@
   "city": "Milano",
   "name": "PiZ",
   "category": "food",
+  "status": "no",
   "comment": "🍕",
   "lat": 45.4620841,
   "lon": 9.185827
@@ -1426,6 +1352,7 @@
   "city": "Milano",
   "name": "Panzerotti Luini",
   "category": "food",
+  "status": "no",
   "comment": "🍕",
   "lat": 45.465785,
   "lon": 9.1915481
@@ -1436,6 +1363,7 @@
   "city": "Milano",
   "name": "Hygge",
   "category": "cafe",
+  "status": "no",
   "comment": "brunch",
   "lat": 45.4584092,
   "lon": 9.1765666
@@ -1446,6 +1374,7 @@
   "city": "Milano",
   "name": "Gelateria Romana",
   "category": "sweets",
+  "status": "no",
   "comment": "🍦",
   "lat": 45.4820964,
   "lon": 9.2129069
@@ -1456,6 +1385,7 @@
   "city": "Milano",
   "name": "Artico Gelateria",
   "category": "sweets",
+  "status": "no",
   "comment": "🍦",
   "lat": 45.4727326,
   "lon": 9.1873617
@@ -1466,6 +1396,7 @@
   "city": "Milano",
   "name": "Venchi Cioccolato e Gelato",
   "category": "sweets",
+  "status": "no",
   "comment": "🍦",
   "check": "кілька точок у місті",
   "lat": 45.4653768,
@@ -1477,6 +1408,7 @@
   "city": "Milano",
   "name": "Martini Bar by D&G",
   "category": "bar",
+  "status": "no",
   "address": "Corso Venezia 15",
   "lat": 45.4683,
   "lon": 9.1983
@@ -1487,6 +1419,7 @@
   "city": "Milano",
   "name": "LùBar",
   "category": "bar",
+  "status": "no",
   "lat": 45.4726566,
   "lon": 9.2001177
  },
@@ -1496,6 +1429,7 @@
   "city": "Milano",
   "name": "Ceresio 7",
   "category": "food",
+  "status": "no",
   "lat": 45.4835174,
   "lon": 9.1803112
  },
@@ -1505,6 +1439,7 @@
   "city": "Milano",
   "name": "Gattopardo",
   "category": "club",
+  "status": "no",
   "comment": "club",
   "lat": 45.4852331,
   "lon": 9.1614442
@@ -1566,10 +1501,8 @@
   "name": "Almsee, Ehrwalder Alm",
   "category": "nature",
   "comment": "hike",
-  "check": "Almsee також є у Верхній Австрії: яке з двох?",
-  "lat": 47.391752,
-  "lon": 10.9785479,
-  "approx": true
+  "lat": 47.38263,
+  "lon": 10.96431
  },
  {
   "id": 154,
@@ -2306,6 +2239,7 @@
   "city": "Wrocław",
   "name": "Cerkiew polowa Narodzenia Bogurodzicy",
   "category": "sight",
-  "check": "місто не вказане, Вроцлав лише припущення"
+  "status": "been",
+  "info": "біля Hala Stulecia"
  }
 ]
