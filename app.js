@@ -223,4 +223,4 @@ $('cat').innerHTML = '<option value="">Усі типи</option>' + catOpts; $('s
 $('form').elements.category.innerHTML = catOpts; $('form').elements.status.innerHTML = stOpts;
 fetch('data/places.app.json').then(r => { if (!r.ok) throw Error(r.status); return r.json(); }).then(d => { base = d; openShared(); map.invalidateSize(); render(); })
   .catch(() => { $('count').textContent = 'Не вдалося завантажити список. Онови сторінку.'; showList(true); });
-if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {});
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(() => {});
