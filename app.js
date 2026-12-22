@@ -4,8 +4,7 @@ const CATS = {
   food:['🍽️','Їжа','ресторан ресторани ресторани їсти поїсти обід вечеря restaurant restaurants food eat lunch dinner'],
   cafe:['☕','Кавʼярні','кафе кава кофе кавярня кофейня сніданок coffee cafe cafes matcha breakfast brunch'],
   sweets:['🍦','Солодке, випічка','морозиво мороженое десерт десерти пекарня торт ice cream icecream gelato lody dessert desserts sweets bakery pastry cake'],
-  bar:['🍸','Бари','бар коктейль коктейлі коктейли випити bar bars cocktail cocktails drinks pub'],
-  club:['🪩','Клуби','клуб танці вечірка club clubs nightclub party dance'],
+  bar:['🍸','Бари й клуби','бар коктейль коктейлі коктейли випити клуб танці вечірка bar bars cocktail cocktails drinks pub club clubs nightclub party dance'],
   sight:['🏛️','Подивитися','памятка памятки визначні достопримечательности краєвид вид замок церква sight sights sightseeing landmark view viewpoint castle church'],
   museum:['🖼️','Музеї','музей галерея мистецтво museum museums gallery art'],
   nature:['🌲','Природа','гори горы озеро ліс лес парк хайк похід nature mountain mountains lake forest park hike hikes hiking'],
@@ -14,10 +13,10 @@ const CATS = {
   shop:['🛍️','Магазини, ринки','магазин ринок рынок секонд одяг вінтаж shop shops shopping store market markets second hand vintage clothes'],
   work:['📚','Бібліотеки, коворкінги','бібліотека библиотека коворкінг навчання університет library libraries coworking study university'],
   hotel:['🛏️','Готелі','готель отель житло hotel hotels stay'],
-  other:['📍','Інше','інше other parking паркінг'],
+  useful:['💡','Корисне','корисне полезное паркінг парковка парковка допомога useful parking help tips'],
 };
-const STATUS = { '':'Без статусу', no:'Не була', want:'Хочу піти', been:'Була', avoid:'Не сподобалось' };
-const STATUS_EN = { '':'no status', no:'not visited', want:'want to go wishlist', been:'visited been', avoid:'disliked avoid' };
+const STATUS = { '':'Без статусу', soon:'Ще попереду', been:'Відвідала' };
+const STATUS_EN = { '':'no status', soon:'want to go wishlist хочу піти', been:'visited been була' };
 // country: [code on the map, English name, other words]
 const COUNTRY = {
   'Австрія':['AT','Austria','Австрия'], 'Польща':['PL','Poland','Польша Polska'], 'Україна':['UA','Ukraine','Украина'], 'Швейцарія':['CH','Switzerland','Швейцария'],
@@ -44,7 +43,16 @@ const cmp = (a, b) => a.localeCompare(b, 'uk');
 
 let base = [], country = '', city = '', editing = null;
 let lock = null;   // {country, city} on a page opened from a shared link; read-only
-let edits = JSON.parse(localStorage.getItem(KEY) || '{}');   // id -> changed fields, or {deleted:true}
+// Edits saved before the statuses and types were simplified still use the old names.
+function upgrade(all) {
+  for (const e of Object.values(all)) {
+    if (e.status === 'avoid' && !/не сподоба/i.test(e.comment || '')) e.comment = [e.comment, 'не сподобалось'].filter(Boolean).join('; ');
+    e.status &&= { want:'soon', no:'soon', avoid:'been' }[e.status] || e.status;
+    e.category &&= { club:'bar', other:'useful' }[e.category] || e.category;
+  }
+  return all;
+}
+let edits = upgrade(JSON.parse(localStorage.getItem(KEY) || '{}'));   // id -> changed fields, or {deleted:true}
 const save = () => localStorage.setItem(KEY, JSON.stringify(edits));
 const all = () => {
   const known = new Set(base.map(p => String(p.id)));
@@ -58,7 +66,25 @@ L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 19, att
 const pins = L.layerGroup(), bubbles = L.layerGroup().addTo(map);
 const markers = new Map();
 let shown = [];
-const fitTo = pts => pts.length && map.fitBounds(L.latLngBounds(pts), { padding: [36, 36], maxZoom: 15, animate: false });
+const still = matchMedia('(prefers-reduced-motion: reduce)');
+function fitTo(pts, smooth) {
+  if (!pts.length) return;
+  const opts = { padding: [36, 36], maxZoom: 15 };
+  if (smooth && !still.matches) map.flyToBounds(L.latLngBounds(pts), { ...opts, duration: 1 });
+  else map.fitBounds(L.latLngBounds(pts), { ...opts, animate: false });
+}
+// Glide to a place and open its card on the map.
+let target = null;
+function show(id) {
+  const m = markers.get(id); if (!m) return;
+  target = id; map.closePopup(); showList(false);
+  document.querySelectorAll('.card').forEach(c => c.classList.toggle('on', c.dataset.id === id));
+  const at = m.getLatLng(), zoom = Math.max(map.getZoom(), 16), km = map.distance(map.getCenter(), at) / 1000;
+  map.once('moveend', () => { if (target !== id) return; target = null; drawMap(); if (!map.hasLayer(m)) pins.addTo(map); m.openPopup(); });
+  if (still.matches) map.setView(at, zoom, { animate: false });
+  else map.flyTo(at, zoom, { duration: km < 5 ? 0.9 : km < 100 ? 1.4 : 2.2 });
+}
+map.on('dragstart', () => { target = null; });
 
 // Far away: one bubble per country. Closer: one per city. Closest: the places themselves.
 function drawMap() {
@@ -82,9 +108,9 @@ function drawMap() {
 map.on('zoomend', drawMap);
 
 const gmaps = p => 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent([p.name, p.address, p.city].filter(Boolean).join(', '));
-const body = (p, onMap) => `<h3>${CATS[p.category]?.[0] || '📍'} ${esc(p.name)}</h3>
+const body = (p, onMap) => `<h3>${CATS[p.category]?.[0] || '📍'} ${p.lat != null && !onMap ? `<button class="name" data-act="show" data-id="${esc(p.id)}">${esc(p.name)}</button>` : esc(p.name)}</h3>
   <p class="meta">${esc([p.city, p.address, p.status || !lock ? STATUS[p.status || ''] : ''].filter(Boolean).join(' · '))}</p>
-  ${p.comment ? `<p>${esc(p.comment)}</p>` : ''}${p.info ? `<p class="info">${esc(p.info)}</p>` : ''}
+  ${p.about ? `<p>${esc(p.about)}</p>` : ''}${p.comment ? `<p class="mine">${esc(p.comment)}</p>` : ''}${p.info ? `<p class="info">${esc(p.info)}</p>` : ''}
   ${p.check && !lock ? `<p class="warn">Перевірити: ${esc(p.check)}</p>` : ''}
   ${p.lat == null ? '<p class="warn">Точну адресу ще не знайдено</p>' : p.approx ? '<p class="warn">Мітка приблизна</p>' : ''}
   <div class="row"><a href="${esc(gmaps(p))}" target="_blank" rel="noopener">Google Maps</a>
@@ -94,12 +120,12 @@ function matches() {   // search text and the two filters, without country and c
   const words = norm($('q').value).split(/\s+/).filter(Boolean);
   return all().filter(p => {
     const c = COUNTRY[p.country] || [], t = CITY[p.city] || [], k = CATS[p.category] || [];
-    const hay = norm([p.name, p.city, ...t, p.country, c[1], c[2], p.comment, p.info, p.address, k[1], k[2], STATUS[p.status || ''], STATUS_EN[p.status || '']].join(' '));
+    const hay = norm([p.name, p.city, ...t, p.country, c[1], c[2], p.about, p.comment, p.info, p.address, k[1], k[2], STATUS[p.status || ''], STATUS_EN[p.status || '']].join(' '));
     return (!lock || (p.country === lock.country && (!lock.city || p.city === lock.city)))
       && (!$('cat').value || p.category === $('cat').value) && ($('status').value === 'all' || (p.status || '') === $('status').value) && words.every(w => hay.includes(w));
   });
 }
-function pick(c, t) { country = c; city = t; render(); $('panel').scrollTop = 0; }
+function pick(c, t) { country = c; city = t; target = null; render('smooth'); $('panel').scrollTop = 0; }
 const item = (kind, name, n, sub) => `<li><button class="line" data-pick="${kind}" data-name="${esc(name)}"><span>${esc(name)}${sub ? ` <small>${esc(sub)}</small>` : ''}</span><b>${n}</b></button></li>`;
 
 function render(fit = true) {
@@ -119,7 +145,7 @@ function render(fit = true) {
   $('count').textContent = items.length ? `Місць: ${items.length}` + (off ? `, без точної адреси: ${off}` : '') : 'Нічого не знайдено';
   $('list').innerHTML = !searching && !country ? countries.map(([c, n]) => item('country', c, n)).join('')
     : !searching && !city && cities.length > 1 ? cities.map(([c, n]) => item('city', c, n, CITY[c]?.[0])).join('')
-    : items.sort((a, b) => cmp(a.country, b.country) || cmp(a.city, b.city) || cmp(a.name, b.name)).map(p => `<li class="card">${body(p)}</li>`).join('');
+    : items.sort((a, b) => cmp(a.country, b.country) || cmp(a.city, b.city) || cmp(a.name, b.name)).map(p => `<li class="card${p.lat != null ? ' go' : ''}" data-id="${esc(p.id)}">${body(p)}</li>`).join('');
 
   shown = items.filter(p => p.lat != null);
   pins.clearLayers(); markers.clear();
@@ -128,7 +154,7 @@ function render(fit = true) {
       html: `<div class="pin ${esc(p.status)} ${p.approx ? 'approx' : ''}"><span>${CATS[p.category]?.[0] || '📍'}</span></div>` });
     markers.set(String(p.id), L.marker([p.lat, p.lon], { icon, title: p.name }).bindPopup(`<div class="pop">${body(p, true)}</div>`, { maxWidth: 250, minWidth: 200 }).addTo(pins));
   }
-  if (fit) fitTo(shown.map(p => [p.lat, p.lon]));
+  if (fit) fitTo(shown.map(p => [p.lat, p.lon]), fit === 'smooth');
   drawMap();
 }
 function showList(on) { document.body.classList.toggle('list', on); $('toggle').textContent = on ? '🗺️ Карта' : '☰ Список'; map.invalidateSize(); }
@@ -154,7 +180,7 @@ function openForm(p) {
   const opts = k => countBy(all(), k).map(([c]) => `<option value="${esc(c)}">`).join('');
   $('cityList').innerHTML = opts('city'); $('countryList').innerHTML = opts('country');
   $('dlgTitle').textContent = p ? 'Змінити місце' : 'Нове місце';
-  const start = p || { category: 'food', status: 'want', city, country };
+  const start = p || { category: 'food', status: 'soon', city, country };
   for (const k of ['name', 'city', 'country', 'category', 'status', 'comment']) f.elements[k].value = start[k] ?? '';
   $('del').hidden = !p; $('dlg').showModal();
 }
@@ -170,13 +196,14 @@ $('add').onclick = () => openForm(null);
 $('toggle').onclick = () => showList(!document.body.classList.contains('list'));
 $('q').oninput = $('cat').onchange = $('status').onchange = () => render();
 document.addEventListener('click', e => {
-  const b = e.target.closest('[data-act],[data-pick],[data-clear]'); if (!b) return;
+  const b = e.target.closest('[data-act],[data-pick],[data-clear]');
+  if (!b) { const card = e.target.closest('.card.go'); if (card && !e.target.closest('a') && !String(getSelection())) show(card.dataset.id); return; }
   const { act, pick: kind, clear, name, id } = b.dataset;
   if (clear) return clear === 'country' ? pick('', '') : pick(country, '');
   if (kind === 'country') return pick(name === country ? '' : name, '');      // a second click takes the choice back
   if (kind === 'city') return pick(country, name === city ? '' : name);
   if (act === 'edit') return openForm(all().find(p => String(p.id) === id));
-  showList(false); const m = markers.get(id); if (m) { map.setView(m.getLatLng(), 16, { animate: false }); drawMap(); m.openPopup(); }
+  show(id);
 });
 $('export').onclick = () => {
   const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify({ app: KEY, edits }, null, 1)], { type: 'application/json' }));
@@ -185,7 +212,7 @@ $('export').onclick = () => {
 $('import').onchange = async e => {
   try {
     const d = JSON.parse(await e.target.files[0].text()); if (d.app !== KEY || typeof d.edits !== 'object') throw 0;
-    if (confirm('Замінити зміни на цьому пристрої даними з копії?')) { edits = d.edits; save(); render(); }
+    if (confirm('Замінити зміни на цьому пристрої даними з копії?')) { edits = upgrade(d.edits); save(); render(); }
   } catch { alert('Це не схоже на копію з цієї аппки.'); }
   e.target.value = '';
 };

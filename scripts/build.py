@@ -1,9 +1,10 @@
 """places.refined.json + manual review -> places.app.json (what the app loads)."""
 import json, pathlib, re, sys
+from about import ABOUT, INFO
 sys.stdout.reconfigure(encoding="utf-8")
 d = pathlib.Path(__file__).resolve().parent.parent / "data"
 P = {o["id"]: o for o in json.loads((d/"places.refined.json").read_text("utf-8"))}
-REJECT = {5,13,15,19,35,52,58,84,85,86,87,92,93,112,144,160,171}      # matched something else
+REJECT = {5,13,15,19,35,52,58,84,85,86,87,92,93,112,144,160,171,224}      # matched something else
 APPROX = {4,6,16,17,48,105,121,148,153,155,163,193,194,213}            # street, area or likely match
 for i in REJECT: P[i].update(lat=None, lon=None)
 for i in APPROX: P[i]["approx"] = True
@@ -47,7 +48,18 @@ P[153].update(lat=47.38263, lon=10.96431, check=""); P[153].pop("approx", None)
 for o in P.values():
     if o["city"] in ("Genève", "Milano") and not o["status"]: o["status"] = "no"
 for i in (15, 33, 24, 84, 85, 87, 91, 93): del P[i]   # Laguna Beach, Candy Bar; closed or probably closed
-keep = ("id","country","city","name","category","status","comment","info","address","check","lat","lon","approx")
+P[44]["comment"] = "не сподобалось, бо дорого як для такої сухої і несмачної випічки"
+# Not confirmed as open in Dec 2026 (6, 7); asked to remove (98-101)
+for i in (6, 7, 98, 99, 100, 101): del P[i]
+for i in (16, 48, 163): P[i]["check"] = ""   # address confirmed on the web
+P[195].update(category="useful", check="обіди онлайн не підтвердилися, уточнити в церкві")
+P[190]["check"] = "безкоштовний четвер відомий лише зі скриншота"
+for i, t in INFO.items(): P[i]["info"] = t
+for i, o in P.items():
+    o["about"] = ABOUT.get(i, "")
+    o["status"] = {"want": "soon", "no": "soon", "avoid": "been"}.get(o["status"], o["status"])
+    o["category"] = {"club": "bar", "other": "useful"}.get(o["category"], o["category"])
+keep = ("id","country","city","name","category","status","about","comment","info","address","check","lat","lon","approx")
 out = [{k: o[k] for k in keep if o.get(k) not in (None, "")} for o in P.values()]
 (d/"places.app.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), "utf-8")
 miss = [o for o in out if "lat" not in o]

@@ -1,5 +1,5 @@
 // Network first, so updates show up; the cache only serves when offline. Map tiles are not stored.
-const CACHE = 'places-to-go-5';
+const CACHE = 'places-to-go-6';
 const LEAFLET = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet';
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./', 'style.css', 'app.js', 'data/places.app.json', 'manifest.webmanifest', 'icon.svg', LEAFLET + '.css', LEAFLET + '.js']))));
 self.addEventListener('fetch', e => {
