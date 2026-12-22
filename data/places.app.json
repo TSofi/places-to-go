@@ -1,0 +1,2185 @@
+[
+ {
+  "id": 1,
+  "country": "Україна",
+  "city": "Київ",
+  "name": "Fenix",
+  "category": "food",
+  "lat": 50.4231706,
+  "lon": 30.5428025
+ },
+ {
+  "id": 2,
+  "country": "Україна",
+  "city": "Київ",
+  "name": "Talkies",
+  "category": "bar",
+  "comment": "коктейлі",
+  "lat": 50.4657723,
+  "lon": 30.5169374
+ },
+ {
+  "id": 3,
+  "country": "Україна",
+  "city": "Київ",
+  "name": "11 Mirrors",
+  "category": "bar",
+  "lat": 50.4467585,
+  "lon": 30.5102764
+ },
+ {
+  "id": 4,
+  "country": "Україна",
+  "city": "Київ",
+  "name": "Fullbar",
+  "category": "bar",
+  "comment": "на Мечникова",
+  "address": "вул. Мечникова",
+  "lat": 50.4376969,
+  "lon": 30.5342921,
+  "approx": true
+ },
+ {
+  "id": 5,
+  "country": "Україна",
+  "city": "Київ",
+  "name": "Квартира 54",
+  "category": "food"
+ },
+ {
+  "id": 6,
+  "country": "Україна",
+  "city": "Київ",
+  "name": "Mimosa Brooklyn Burger",
+  "category": "food",
+  "check": "на карті це «Мімоза Бруклін Піца»",
+  "lat": 50.4420144,
+  "lon": 30.522624,
+  "approx": true
+ },
+ {
+  "id": 7,
+  "country": "Україна",
+  "city": "Київ",
+  "name": "Rojo Ojo",
+  "category": "food",
+  "comment": "мексиканська кухня, коктейлі",
+  "lat": 50.5136773,
+  "lon": 30.4996927
+ },
+ {
+  "id": 8,
+  "country": "Україна",
+  "city": "Київ",
+  "name": "Будинок великого дива",
+  "category": "food",
+  "comment": "подача",
+  "lat": 50.4348449,
+  "lon": 30.5163984
+ },
+ {
+  "id": 9,
+  "country": "Україна",
+  "city": "Київ",
+  "name": "With love",
+  "category": "food"
+ },
+ {
+  "id": 10,
+  "country": "Україна",
+  "city": "Київ",
+  "name": "Косатка",
+  "category": "food",
+  "comment": "бургери",
+  "lat": 50.4551356,
+  "lon": 30.5114451
+ },
+ {
+  "id": 11,
+  "country": "Україна",
+  "city": "Київ",
+  "name": "Бургер Ніша",
+  "category": "food"
+ },
+ {
+  "id": 12,
+  "country": "Україна",
+  "city": "Київ",
+  "name": "BGRN",
+  "category": "food",
+  "comment": "секретна тераса",
+  "lat": 50.4587401,
+  "lon": 30.5174852
+ },
+ {
+  "id": 13,
+  "country": "Україна",
+  "city": "Київ",
+  "name": "Ahub",
+  "category": "work",
+  "comment": "коворкінг"
+ },
+ {
+  "id": 14,
+  "country": "Україна",
+  "city": "Київ",
+  "name": "The Sinners",
+  "category": "bar",
+  "comment": "bar"
+ },
+ {
+  "id": 15,
+  "country": "Україна",
+  "city": "Одеса",
+  "name": "Laguna Beach",
+  "category": "beach"
+ },
+ {
+  "id": 16,
+  "country": "Україна",
+  "city": "Одеса",
+  "name": "Monika pinza pasta bar",
+  "category": "food",
+  "check": "на карті є «MONICA» на Європейській, імовірно вона",
+  "lat": 46.4829508,
+  "lon": 30.7389092,
+  "approx": true
+ },
+ {
+  "id": 17,
+  "country": "Україна",
+  "city": "Одеса",
+  "name": "Чорноморка Аркадія",
+  "category": "food",
+  "address": "Аркадія",
+  "lat": 46.431789,
+  "lon": 30.760832,
+  "approx": true
+ },
+ {
+  "id": 18,
+  "country": "Україна",
+  "city": "Одеса",
+  "name": "M1 Club Hotel",
+  "category": "hotel",
+  "lat": 46.478444,
+  "lon": 30.7646025
+ },
+ {
+  "id": 19,
+  "country": "Україна",
+  "city": "Львів",
+  "name": "Ahub",
+  "category": "work",
+  "comment": "коворкинг"
+ },
+ {
+  "id": 20,
+  "country": "Україна",
+  "city": "Львів",
+  "name": "Hush",
+  "category": "bar",
+  "comment": "kokteil-bar",
+  "address": "вул. Староєврейська 5",
+  "lat": 49.8405195,
+  "lon": 24.0314304
+ },
+ {
+  "id": 21,
+  "country": "Україна",
+  "city": "Кривий Ріг",
+  "name": "Grace",
+  "category": "food",
+  "comment": "лакшкри стайл. Сердземноморська плюс паста"
+ },
+ {
+  "id": 22,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Konspira",
+  "category": "food",
+  "status": "been",
+  "comment": "polska kuchnia, styl PRL-u класно. трошки дорогувато але смачно.",
+  "lat": 51.1092597,
+  "lon": 17.0283023
+ },
+ {
+  "id": 23,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Chłeboteka",
+  "category": "sweets",
+  "status": "been",
+  "comment": "выпечка (не особо вкусно)",
+  "lat": 51.1054612,
+  "lon": 17.0118321
+ },
+ {
+  "id": 24,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Bento Cake & Kawa",
+  "category": "sweets",
+  "comment": "чизкейк отмачивает в шоколаде и подают как мороженое"
+ },
+ {
+  "id": 25,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Culto",
+  "category": "food",
+  "comment": "классное меню и можно столик зарезервировать",
+  "info": "https://www.culto.pl/",
+  "lat": 51.1032692,
+  "lon": 17.0291144
+ },
+ {
+  "id": 26,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Czarna Magia Cafe & Bistro",
+  "category": "cafe",
+  "comment": "огромный выбор необычного кофе и чая, а дворик этого места - словно привет из Италии",
+  "info": "Instagram: @czarnamagiacafe",
+  "lat": 51.1101717,
+  "lon": 17.02932
+ },
+ {
+  "id": 27,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Concordia Taste",
+  "category": "bar",
+  "comment": "бар, гарний вид (заходишь ідеш до ліфту і 5 поверх і це як тарас)",
+  "lat": 51.1161087,
+  "lon": 17.0385568
+ },
+ {
+  "id": 28,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "VaffaNapoli",
+  "category": "food",
+  "status": "want",
+  "comment": "pizza (4,7 р) не перевіряла",
+  "lat": 51.108436,
+  "lon": 17.0241101
+ },
+ {
+  "id": 29,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "ReBro",
+  "category": "food",
+  "status": "want",
+  "comment": "стейки, бургери не перевіряла",
+  "lat": 51.111628,
+  "lon": 17.0318595
+ },
+ {
+  "id": 30,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Pizza Si",
+  "category": "food",
+  "status": "want",
+  "comment": "(4,7 р) не перевіряла",
+  "lat": 51.099741,
+  "lon": 17.0305288
+ },
+ {
+  "id": 31,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Cukiernia GiGi",
+  "category": "sweets",
+  "status": "want",
+  "comment": "випічка, lody не перевіряла",
+  "lat": 51.0762258,
+  "lon": 17.0421225
+ },
+ {
+  "id": 32,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "BubbleLove",
+  "category": "sweets",
+  "status": "want",
+  "comment": "випічка. не перевіряла"
+ },
+ {
+  "id": 33,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Candy Bar",
+  "category": "sweets",
+  "status": "want",
+  "comment": "не перевіряла"
+ },
+ {
+  "id": 34,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Meistersztyk",
+  "category": "sweets",
+  "comment": "lody",
+  "lat": 51.1095219,
+  "lon": 17.0244973
+ },
+ {
+  "id": 35,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Krasnolód",
+  "category": "sweets",
+  "comment": "lody"
+ },
+ {
+  "id": 36,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Mollinari",
+  "category": "sweets",
+  "comment": "lody",
+  "lat": 51.1104934,
+  "lon": 17.0341748
+ },
+ {
+  "id": 37,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Piekarnia Sąsiedzi",
+  "category": "cafe",
+  "comment": "śniadania, tanio",
+  "lat": 51.1115831,
+  "lon": 17.0549719
+ },
+ {
+  "id": 38,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Campo",
+  "category": "food",
+  "status": "want",
+  "comment": "стейки не перевіряла",
+  "lat": 51.1076131,
+  "lon": 17.0428759
+ },
+ {
+  "id": 39,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Bułka z masłem",
+  "category": "food",
+  "status": "been",
+  "comment": "смачно",
+  "lat": 51.1088336,
+  "lon": 17.0287
+ },
+ {
+  "id": 40,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Charlotte",
+  "category": "cafe",
+  "comment": "свежая выпечка",
+  "lat": 51.1084796,
+  "lon": 17.0260038
+ },
+ {
+  "id": 41,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Szajnochy 11",
+  "category": "food",
+  "status": "been",
+  "comment": "sushi (осстаніц раз була 2 роки назад отруїлась до цього було класно)",
+  "address": "ul. Karola Szajnochy 11",
+  "lat": 51.1084867,
+  "lon": 17.0290786
+ },
+ {
+  "id": 42,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Oliwa i ogień",
+  "category": "food",
+  "status": "been",
+  "comment": "4,4 pizza, pasta - обожнюю",
+  "lat": 51.1162601,
+  "lon": 17.0419683
+ },
+ {
+  "id": 43,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Petit by Herman",
+  "category": "cafe",
+  "comment": "Śniadania + serniczki мягкие",
+  "address": "ul. Sienkiewicza 30d",
+  "lat": 51.1171814,
+  "lon": 17.047722
+ },
+ {
+  "id": 44,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Poko Bakery",
+  "category": "sweets",
+  "status": "been",
+  "comment": "не сподобалося",
+  "lat": 51.1108819,
+  "lon": 17.0350949
+ },
+ {
+  "id": 45,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Cafe Berg",
+  "category": "cafe",
+  "comment": "kawka z widokiem na Odrę",
+  "lat": 51.1039667,
+  "lon": 17.0379278
+ },
+ {
+  "id": 46,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Kwiaty Kawy i Inne",
+  "category": "cafe",
+  "comment": "Café gdzie dużo kwatów. branch",
+  "address": "plac Kościuszki 12",
+  "lat": 51.1023414,
+  "lon": 17.0290802
+ },
+ {
+  "id": 48,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Salvador",
+  "category": "bar",
+  "comment": "Środa: happy hour, 17-20 - Drink 2+1. Czwartek 17-20 1 20% dla studentów",
+  "address": "ul. Karola Szajnochy 1-5",
+  "check": "мітка на Plac Solny 16, у нотатці Szajnochy 1-5",
+  "lat": 51.1086544,
+  "lon": 17.0293934,
+  "approx": true
+ },
+ {
+  "id": 49,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Forma Płynna",
+  "category": "beach",
+  "comment": "Beach bar. Alko, Jedzonko, PubQuizy, Obok Siatkówka",
+  "lat": 51.1071301,
+  "lon": 17.0562034
+ },
+ {
+  "id": 50,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Odrapany",
+  "category": "beach",
+  "comment": "Beach bar. Muzyka Techno, Alko, Jedzonko",
+  "lat": 51.1031411,
+  "lon": 17.0710647
+ },
+ {
+  "id": 51,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "ZaZoo",
+  "category": "beach",
+  "comment": "Beach club",
+  "lat": 51.1050271,
+  "lon": 17.0681952
+ },
+ {
+  "id": 52,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Wehikuł Czasu",
+  "category": "fun",
+  "comment": "Escape room"
+ },
+ {
+  "id": 53,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Zagrywki",
+  "category": "fun",
+  "comment": "miejsce na wypad ze znajomymi, zeby pograć w mini golfa",
+  "lat": 51.0999708,
+  "lon": 17.0304451
+ },
+ {
+  "id": 54,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Sky Tower",
+  "category": "sight",
+  "comment": "вид на Вроцлав білет купувати онлайн 20 зл",
+  "lat": 51.0945185,
+  "lon": 17.0195533
+ },
+ {
+  "id": 55,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Moonstreet",
+  "category": "fun",
+  "comment": "Escape room na ulicy"
+ },
+ {
+  "id": 56,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Muzeum Iluzji",
+  "category": "museum",
+  "status": "been",
+  "comment": "прикольно просто пойти отвлектись не прям вау",
+  "address": "Staromłyńska 4",
+  "lat": 51.1153282,
+  "lon": 17.0397622
+ },
+ {
+  "id": 57,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Nocny Targ",
+  "category": "food",
+  "address": "Tęczowa 65",
+  "lat": 51.1058285,
+  "lon": 17.0120512
+ },
+ {
+  "id": 58,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Targowisko Młyn",
+  "category": "shop",
+  "comment": "ринок всього"
+ },
+ {
+  "id": 59,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "War zone",
+  "category": "fun",
+  "comment": "можно стрелять настоящим оружием (большой выбор)",
+  "lat": 51.0895181,
+  "lon": 17.0119942
+ },
+ {
+  "id": 60,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Drewniany mostek wiszący nad Widawą",
+  "category": "nature",
+  "comment": "вбить в гугл карту - просто место где мост деревянный старый над речкой."
+ },
+ {
+  "id": 61,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Podziemia klasztoru Sióstr Szkolnych de Notre Dame",
+  "category": "sight",
+  "comment": "zobaczyć pozostałości zamku książęcego z XIII wieku (free wejście)",
+  "lat": 51.1159755,
+  "lon": 17.043521
+ },
+ {
+  "id": 62,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Tarczyński Arena",
+  "category": "sight",
+  "comment": "Taras widokowy - możliwość free wejścia na trybune D stadionu",
+  "lat": 51.1411861,
+  "lon": 16.9438067
+ },
+ {
+  "id": 63,
+  "country": "Польща",
+  "city": "Szklarska Poręba",
+  "name": "Szklarska Poręba",
+  "category": "nature",
+  "comment": "góry (115 km od Wr)",
+  "lat": 50.8142837,
+  "lon": 15.4544967
+ },
+ {
+  "id": 64,
+  "country": "Польща",
+  "city": "Wałbrzych",
+  "name": "Zamek Książ",
+  "category": "sight",
+  "comment": "75 km of Wr",
+  "lat": 50.8422156,
+  "lon": 16.2918513
+ },
+ {
+  "id": 65,
+  "country": "Польща",
+  "city": "Kraków",
+  "name": "Tag Cocktail Bar",
+  "category": "bar"
+ },
+ {
+  "id": 66,
+  "country": "Польща",
+  "city": "Kraków",
+  "name": "Dobro&Dobro Cafe",
+  "category": "cafe",
+  "comment": "власники українці"
+ },
+ {
+  "id": 67,
+  "country": "Польща",
+  "city": "Kraków",
+  "name": "Dragon Tail",
+  "category": "food",
+  "lat": 50.0494775,
+  "lon": 19.9431379
+ },
+ {
+  "id": 68,
+  "country": "Польща",
+  "city": "Lublin",
+  "name": "Dirty Joe",
+  "category": "food",
+  "comment": "фастфуд багато сиру",
+  "lat": 51.2477208,
+  "lon": 22.562835
+ },
+ {
+  "id": 69,
+  "country": "Польща",
+  "city": "Lublin",
+  "name": "Queen Mama",
+  "category": "food",
+  "comment": "pasta"
+ },
+ {
+  "id": 70,
+  "country": "Польща",
+  "city": "Łódź",
+  "name": "W bańce",
+  "category": "hotel",
+  "comment": "куполи в лісі",
+  "check": "ліс біля міста, точне місце перевірити",
+  "lat": 51.8161353,
+  "lon": 19.5685475
+ },
+ {
+  "id": 71,
+  "country": "Польща",
+  "city": "Warszawa",
+  "name": "Loreta Bar",
+  "category": "bar",
+  "lat": 52.2311684,
+  "lon": 21.0148318
+ },
+ {
+  "id": 72,
+  "country": "Польща",
+  "city": "Warszawa",
+  "name": "Burakowska 14",
+  "category": "sight",
+  "comment": "фри вход на крышу красивый вид можно фотографироваться.",
+  "address": "ul. Burakowska 14",
+  "lat": 52.2554327,
+  "lon": 20.9790898
+ },
+ {
+  "id": 73,
+  "country": "Польща",
+  "city": "Warszawa",
+  "name": "Raffles Europejski Warsaw",
+  "category": "hotel",
+  "lat": 52.241927,
+  "lon": 21.0150595
+ },
+ {
+  "id": 74,
+  "country": "Польща",
+  "city": "Warszawa",
+  "name": "Dock19 by Gessler",
+  "category": "food",
+  "lat": 52.2411126,
+  "lon": 21.0281951
+ },
+ {
+  "id": 75,
+  "country": "Польща",
+  "city": "Warszawa",
+  "name": "Galeria Młociny",
+  "category": "shop",
+  "comment": "cheep clothes primark",
+  "lat": 52.2950376,
+  "lon": 20.9306911
+ },
+ {
+  "id": 76,
+  "country": "Польща",
+  "city": "Warszawa",
+  "name": "Biblioteka Uniwersytecka w Warszawie",
+  "category": "work",
+  "address": "Dobra 56/66",
+  "lat": 52.2426428,
+  "lon": 21.0250683
+ },
+ {
+  "id": 77,
+  "country": "Польща",
+  "city": "Warszawa",
+  "name": "Ogród Biblioteki Uniwersyteckiej",
+  "category": "nature",
+  "address": "Dobra 56/66",
+  "check": "у нотатці адреса Dobra 56/55",
+  "lat": 52.2426805,
+  "lon": 21.0256698
+ },
+ {
+  "id": 78,
+  "country": "Польща",
+  "city": "Warszawa",
+  "name": "Bazar Olimpia",
+  "category": "shop",
+  "comment": "opt, дешёвые цены",
+  "lat": 52.2400018,
+  "lon": 20.956008
+ },
+ {
+  "id": 79,
+  "country": "Польща",
+  "city": "Warszawa",
+  "name": "Varso Tower",
+  "category": "work",
+  "comment": "koworking",
+  "address": "Chmielna 69",
+  "lat": 52.2288291,
+  "lon": 21.0000476
+ },
+ {
+  "id": 80,
+  "country": "Польща",
+  "city": "Warszawa",
+  "name": "Patio",
+  "category": "cafe",
+  "comment": "kawiarnia",
+  "address": "Piwna 40/42",
+  "lat": 52.2493377,
+  "lon": 21.0113411
+ },
+ {
+  "id": 81,
+  "country": "Польща",
+  "city": "Warszawa",
+  "name": "Cava",
+  "category": "cafe",
+  "comment": "kofe",
+  "address": "Nowy Świat 30",
+  "lat": 52.2333217,
+  "lon": 21.0196454
+ },
+ {
+  "id": 82,
+  "country": "Польща",
+  "city": "Warszawa",
+  "name": "Concept 13",
+  "category": "food",
+  "comment": "restaurant",
+  "lat": 52.2303927,
+  "lon": 21.0189589
+ },
+ {
+  "id": 83,
+  "country": "Польща",
+  "city": "Warszawa",
+  "name": "Flaming & Co",
+  "category": "food",
+  "comment": "restaurant",
+  "lat": 52.2228798,
+  "lon": 21.021022
+ },
+ {
+  "id": 84,
+  "country": "Польща",
+  "city": "Warszawa",
+  "name": "Lulu Bar",
+  "category": "bar"
+ },
+ {
+  "id": 85,
+  "country": "Польща",
+  "city": "Warszawa",
+  "name": "Paloma Inn",
+  "category": "food",
+  "comment": "restaurant"
+ },
+ {
+  "id": 86,
+  "country": "Польща",
+  "city": "Warszawa",
+  "name": "Floor No 2",
+  "category": "food",
+  "comment": "restaurant"
+ },
+ {
+  "id": 87,
+  "country": "Польща",
+  "city": "Warszawa",
+  "name": "Polska Różana",
+  "category": "food",
+  "comment": "restaurant"
+ },
+ {
+  "id": 88,
+  "country": "Польща",
+  "city": "Warszawa",
+  "name": "Restauracja J",
+  "category": "food",
+  "comment": "breakfast"
+ },
+ {
+  "id": 89,
+  "country": "Польща",
+  "city": "Warszawa",
+  "name": "Być może",
+  "category": "cafe",
+  "comment": "breakfast",
+  "lat": 52.2357626,
+  "lon": 21.0044127
+ },
+ {
+  "id": 90,
+  "country": "Польща",
+  "city": "Warszawa",
+  "name": "Piano Bar",
+  "category": "bar",
+  "lat": 52.2320974,
+  "lon": 20.9921516
+ },
+ {
+  "id": 91,
+  "country": "Польща",
+  "city": "Warszawa",
+  "name": "SLA",
+  "category": "bar",
+  "comment": "bar"
+ },
+ {
+  "id": 92,
+  "country": "Польща",
+  "city": "Warszawa",
+  "name": "The Roof",
+  "category": "bar",
+  "comment": "bar"
+ },
+ {
+  "id": 93,
+  "country": "Польща",
+  "city": "Warszawa",
+  "name": "Nest Cafe",
+  "category": "cafe"
+ },
+ {
+  "id": 94,
+  "country": "Польща",
+  "city": "Warszawa",
+  "name": "Łazienki Królewskie",
+  "category": "nature",
+  "lat": 52.2126209,
+  "lon": 21.0339496
+ },
+ {
+  "id": 95,
+  "country": "Польща",
+  "city": "Warszawa",
+  "name": "Park Szczęśliwicki",
+  "category": "nature",
+  "lat": 52.2053034,
+  "lon": 20.9593665
+ },
+ {
+  "id": 96,
+  "country": "Польща",
+  "city": "Warszawa",
+  "name": "Hangar 646",
+  "category": "fun",
+  "comment": "Airo trampolin park",
+  "lat": 52.2775943,
+  "lon": 21.0469402
+ },
+ {
+  "id": 97,
+  "country": "Польща",
+  "city": "Warszawa",
+  "name": "Cybermachina",
+  "category": "bar",
+  "comment": "Club",
+  "lat": 52.2351611,
+  "lon": 21.0188889
+ },
+ {
+  "id": 98,
+  "country": "Польща",
+  "city": "Warszawa",
+  "name": "Ескобар",
+  "category": "bar",
+  "status": "avoid",
+  "comment": "Не варто ідти",
+  "check": "точного місця немає"
+ },
+ {
+  "id": 99,
+  "country": "Польща",
+  "city": "Warszawa",
+  "name": "каіф_евентс",
+  "category": "fun",
+  "status": "avoid",
+  "comment": "Не варто ідти",
+  "check": "події, без адреси"
+ },
+ {
+  "id": 100,
+  "country": "Польща",
+  "city": "Warszawa",
+  "name": "тусовки від «наші люди»",
+  "category": "fun",
+  "status": "avoid",
+  "comment": "Не варто ідти",
+  "check": "події, без адреси"
+ },
+ {
+  "id": 101,
+  "country": "Польща",
+  "city": "Warszawa",
+  "name": "Myata",
+  "category": "bar",
+  "status": "avoid",
+  "comment": "Не варто ідти (рос. франшиза)"
+ },
+ {
+  "id": 102,
+  "country": "Польща",
+  "city": "Gdańsk",
+  "name": "Plenum Cafe",
+  "category": "cafe",
+  "lat": 54.3643465,
+  "lon": 18.6487455
+ },
+ {
+  "id": 103,
+  "country": "Польща",
+  "city": "Łeba",
+  "name": "Wydma Łącka (Ruchome piaski)",
+  "category": "nature",
+  "comment": "пустиня, вище Ґдині; недалеко від Ґдині, вище",
+  "lat": 54.7497608,
+  "lon": 17.4355286
+ },
+ {
+  "id": 105,
+  "country": "Польща",
+  "city": "Lądek-Zdrój",
+  "name": "Lądek-Zdrój",
+  "category": "nature",
+  "comment": "góry (біля Чехії, під вроцлавом)",
+  "lat": 50.3464722,
+  "lon": 16.8673511,
+  "approx": true
+ },
+ {
+  "id": 106,
+  "country": "Польща",
+  "city": "Milicz",
+  "name": "Dolina Baryczy",
+  "category": "nature",
+  "lat": 51.4874647,
+  "lon": 17.1642109
+ },
+ {
+  "id": 107,
+  "country": "Польща",
+  "city": "Stradomia Dolna",
+  "name": "Arboretum Leśne im. Stefana Białoboka",
+  "category": "nature",
+  "status": "want",
+  "info": "зі скриншота TikTok",
+  "lat": 51.2664051,
+  "lon": 17.6773839
+ },
+ {
+  "id": 108,
+  "country": "Польща",
+  "city": "Kudowa-Zdrój",
+  "name": "Szczeliniec Wielki",
+  "category": "nature",
+  "status": "want",
+  "info": "Góry Stołowe",
+  "lat": 50.4848143,
+  "lon": 16.3410065
+ },
+ {
+  "id": 109,
+  "country": "Чехія",
+  "city": "Adršpach",
+  "name": "Adršpašské skály",
+  "category": "nature",
+  "address": "Skalne Miasto",
+  "check": "у нотатці стоїть під Польщею, але це Чехія",
+  "lat": 50.6156486,
+  "lon": 16.122673
+ },
+ {
+  "id": 110,
+  "country": "Чехія",
+  "city": "Praha",
+  "name": "Pivovar Národní",
+  "category": "food",
+  "status": "want",
+  "info": "національна чеська кухня, «must visit»; 200-600 Kč",
+  "lat": 50.0812649,
+  "lon": 14.4151609
+ },
+ {
+  "id": 111,
+  "country": "Чехія",
+  "city": "Praha",
+  "name": "Секретний бар із психологічним тестом",
+  "category": "bar",
+  "status": "want",
+  "info": "без меню: напій підбирають за психологічним тестом",
+  "check": "назви на скриншоті немає"
+ },
+ {
+  "id": 112,
+  "country": "Словаччина",
+  "city": "Bratislava",
+  "name": "Alpaca Cafe",
+  "category": "cafe",
+  "status": "want",
+  "info": "кафе з альпаками"
+ },
+ {
+  "id": 113,
+  "country": "Німеччина",
+  "city": "Wernigerode",
+  "name": "Wernigerode",
+  "category": "nature",
+  "lat": 51.8235736,
+  "lon": 10.7535775
+ },
+ {
+  "id": 114,
+  "country": "Німеччина",
+  "city": "Nienhagen",
+  "name": "Gespensterwald",
+  "category": "nature",
+  "lat": 54.159418,
+  "lon": 11.9396011
+ },
+ {
+  "id": 115,
+  "country": "Німеччина",
+  "city": "Spreewald",
+  "name": "Spreewald",
+  "category": "nature",
+  "comment": "Spree forest",
+  "lat": 51.9532976,
+  "lon": 13.8848784
+ },
+ {
+  "id": 116,
+  "country": "Німеччина",
+  "city": "Bad Schandau",
+  "name": "Schrammsteinaussicht",
+  "category": "nature",
+  "lat": 50.91245,
+  "lon": 14.2043301
+ },
+ {
+  "id": 117,
+  "country": "Німеччина",
+  "city": "München",
+  "name": "Asamkirche",
+  "category": "sight",
+  "status": "want",
+  "info": "каплиця XVIII століття",
+  "lat": 48.1352103,
+  "lon": 11.5695229
+ },
+ {
+  "id": 118,
+  "country": "Болгарія",
+  "city": "Sunny Beach",
+  "name": "Sunny Beach",
+  "category": "beach",
+  "comment": "busses: diesbus.com",
+  "lat": 42.6892559,
+  "lon": 27.7060843
+ },
+ {
+  "id": 119,
+  "country": "Франція",
+  "city": "Paris",
+  "name": "Le Jardin du Petit Palais",
+  "category": "cafe",
+  "comment": "Café - Restaurant",
+  "lat": 48.866042,
+  "lon": 2.3153496
+ },
+ {
+  "id": 120,
+  "country": "Угорщина",
+  "city": "Budapest",
+  "name": "Café Astoria",
+  "category": "cafe",
+  "comment": "ulica Kossuth Laios u. 19",
+  "address": "Kossuth Lajos u. 19",
+  "check": "у нотатці під Amsterdam, але це адреса в Будапешті",
+  "lat": 47.4940622,
+  "lon": 19.0594472
+ },
+ {
+  "id": 121,
+  "country": "Швейцарія",
+  "city": "Montreux",
+  "name": "Montreux",
+  "category": "sight",
+  "comment": "Монтре",
+  "lat": 46.4358597,
+  "lon": 6.9103688,
+  "approx": true
+ },
+ {
+  "id": 122,
+  "country": "Швейцарія",
+  "city": "Genève",
+  "name": "Beau Coffee",
+  "category": "cafe",
+  "comment": "Coffee/ matcha",
+  "lat": 46.1957459,
+  "lon": 6.1569165
+ },
+ {
+  "id": 123,
+  "country": "Швейцарія",
+  "city": "Genève",
+  "name": "Mame",
+  "category": "cafe",
+  "comment": "Coffee/ matcha",
+  "lat": 46.2072432,
+  "lon": 6.1400021
+ },
+ {
+  "id": 124,
+  "country": "Швейцарія",
+  "city": "Genève",
+  "name": "My Little Cup",
+  "category": "cafe",
+  "comment": "Coffee/ matcha",
+  "lat": 46.203532,
+  "lon": 6.1574001
+ },
+ {
+  "id": 125,
+  "country": "Швейцарія",
+  "city": "Genève",
+  "name": "Oh Martine",
+  "category": "cafe",
+  "comment": "Coffee/ matcha",
+  "lat": 46.2111562,
+  "lon": 6.1420403
+ },
+ {
+  "id": 126,
+  "country": "Швейцарія",
+  "city": "Genève",
+  "name": "Pages & Sips",
+  "category": "cafe",
+  "comment": "Coffee/ matcha",
+  "lat": 46.2013951,
+  "lon": 6.1467234
+ },
+ {
+  "id": 127,
+  "country": "Швейцарія",
+  "city": "Genève",
+  "name": "La Bastide",
+  "category": "cafe",
+  "comment": "Coffee/ matcha",
+  "lat": 46.2021722,
+  "lon": 6.1450494
+ },
+ {
+  "id": 128,
+  "country": "Швейцарія",
+  "city": "Genève",
+  "name": "Les Petites Artisanes",
+  "category": "cafe",
+  "comment": "Coffee/ matcha",
+  "lat": 46.1946288,
+  "lon": 6.1475126
+ },
+ {
+  "id": 129,
+  "country": "Швейцарія",
+  "city": "Genève",
+  "name": "Le Loti",
+  "category": "food",
+  "lat": 46.2504517,
+  "lon": 6.1496802
+ },
+ {
+  "id": 130,
+  "country": "Швейцарія",
+  "city": "Genève",
+  "name": "Bleu Nuit",
+  "category": "food",
+  "lat": 46.2003871,
+  "lon": 6.1392706
+ },
+ {
+  "id": 131,
+  "country": "Швейцарія",
+  "city": "Genève",
+  "name": "Bombar",
+  "category": "food",
+  "lat": 46.1918257,
+  "lon": 6.1444585
+ },
+ {
+  "id": 132,
+  "country": "Швейцарія",
+  "city": "Genève",
+  "name": "Four Seasons",
+  "category": "food",
+  "comment": "breakfast & lunch",
+  "lat": 46.2070338,
+  "lon": 6.1469866
+ },
+ {
+  "id": 133,
+  "country": "Швейцарія",
+  "city": "Genève",
+  "name": "Izumi",
+  "category": "food",
+  "lat": 46.2069902,
+  "lon": 6.1470892
+ },
+ {
+  "id": 134,
+  "country": "Швейцарія",
+  "city": "Genève",
+  "name": "Inda Bar",
+  "category": "food"
+ },
+ {
+  "id": 135,
+  "country": "Швейцарія",
+  "city": "Genève",
+  "name": "Sauvage",
+  "category": "food",
+  "lat": 46.1942361,
+  "lon": 6.1422208
+ },
+ {
+  "id": 136,
+  "country": "Швейцарія",
+  "city": "Genève",
+  "name": "Lou One Windows",
+  "category": "food"
+ },
+ {
+  "id": 137,
+  "country": "Швейцарія",
+  "city": "Genève",
+  "name": "Kakinuma",
+  "category": "food",
+  "lat": 46.2027011,
+  "lon": 6.1576664
+ },
+ {
+  "id": 138,
+  "country": "Італія",
+  "city": "Milano",
+  "name": "PiZ",
+  "category": "food",
+  "comment": "🍕",
+  "lat": 45.4620841,
+  "lon": 9.185827
+ },
+ {
+  "id": 139,
+  "country": "Італія",
+  "city": "Milano",
+  "name": "Panzerotti Luini",
+  "category": "food",
+  "comment": "🍕",
+  "lat": 45.465785,
+  "lon": 9.1915481
+ },
+ {
+  "id": 140,
+  "country": "Італія",
+  "city": "Milano",
+  "name": "Hygge",
+  "category": "cafe",
+  "comment": "brunch",
+  "lat": 45.4584092,
+  "lon": 9.1765666
+ },
+ {
+  "id": 141,
+  "country": "Італія",
+  "city": "Milano",
+  "name": "Gelateria Romana",
+  "category": "sweets",
+  "comment": "🍦",
+  "lat": 45.4820964,
+  "lon": 9.2129069
+ },
+ {
+  "id": 142,
+  "country": "Італія",
+  "city": "Milano",
+  "name": "Artico Gelateria",
+  "category": "sweets",
+  "comment": "🍦",
+  "lat": 45.4727326,
+  "lon": 9.1873617
+ },
+ {
+  "id": 143,
+  "country": "Італія",
+  "city": "Milano",
+  "name": "Venchi Cioccolato e Gelato",
+  "category": "sweets",
+  "comment": "🍦",
+  "check": "кілька точок у місті",
+  "lat": 45.4653768,
+  "lon": 9.188662
+ },
+ {
+  "id": 144,
+  "country": "Італія",
+  "city": "Milano",
+  "name": "Martini Bar by D&G",
+  "category": "bar"
+ },
+ {
+  "id": 145,
+  "country": "Італія",
+  "city": "Milano",
+  "name": "LùBar",
+  "category": "bar",
+  "lat": 45.4726566,
+  "lon": 9.2001177
+ },
+ {
+  "id": 146,
+  "country": "Італія",
+  "city": "Milano",
+  "name": "Ceresio 7",
+  "category": "food",
+  "lat": 45.4835174,
+  "lon": 9.1803112
+ },
+ {
+  "id": 147,
+  "country": "Італія",
+  "city": "Milano",
+  "name": "Gattopardo",
+  "category": "club",
+  "comment": "club",
+  "lat": 45.4852331,
+  "lon": 9.1614442
+ },
+ {
+  "id": 148,
+  "country": "Італія",
+  "city": "Tarvisio",
+  "name": "Tarvisio",
+  "category": "nature",
+  "comment": "⛰️",
+  "lat": 46.5035163,
+  "lon": 13.575616,
+  "approx": true
+ },
+ {
+  "id": 149,
+  "country": "Греція",
+  "city": "Mykonos",
+  "name": "Nammos Mykonos",
+  "category": "beach",
+  "comment": "beach,gastronomy, events",
+  "lat": 37.4155812,
+  "lon": 25.3369359
+ },
+ {
+  "id": 150,
+  "country": "Ісландія",
+  "city": "Reykjavík",
+  "name": "Sky Lagoon",
+  "category": "fun",
+  "lat": 64.1164654,
+  "lon": -21.9464351
+ },
+ {
+  "id": 151,
+  "country": "Австрія",
+  "city": "Ehrwald",
+  "name": "Drachensee",
+  "category": "nature",
+  "comment": "hike",
+  "lat": 47.3583046,
+  "lon": 10.9346561
+ },
+ {
+  "id": 152,
+  "country": "Австрія",
+  "city": "Reutte",
+  "name": "Plansee",
+  "category": "nature",
+  "comment": "hike",
+  "lat": 47.4743297,
+  "lon": 10.8128849
+ },
+ {
+  "id": 153,
+  "country": "Австрія",
+  "city": "Ehrwald",
+  "name": "Almsee, Ehrwalder Alm",
+  "category": "nature",
+  "comment": "hike",
+  "check": "Almsee також є у Верхній Австрії: яке з двох?",
+  "lat": 47.391752,
+  "lon": 10.9785479,
+  "approx": true
+ },
+ {
+  "id": 154,
+  "country": "Австрія",
+  "city": "Biberwier",
+  "name": "Blindsee",
+  "category": "nature",
+  "status": "want",
+  "info": "лавка з видом 10/10",
+  "lat": 47.3622419,
+  "lon": 10.847519
+ },
+ {
+  "id": 155,
+  "country": "Австрія",
+  "city": "Sankt Johann im Pongau",
+  "name": "Liechtensteinklamm",
+  "category": "nature",
+  "status": "want",
+  "info": "ущелина з гвинтовими сходами",
+  "lat": 47.3146048,
+  "lon": 13.192033,
+  "approx": true
+ },
+ {
+  "id": 156,
+  "country": "Австрія",
+  "city": "Admont",
+  "name": "Gesäuseeingang",
+  "category": "nature",
+  "address": "вʼїзд у Nationalpark Gesäuse",
+  "lat": 47.5833042,
+  "lon": 14.5247017
+ },
+ {
+  "id": 157,
+  "country": "Австрія",
+  "city": "Lunz am See",
+  "name": "Seebad",
+  "category": "beach",
+  "address": "Lunzer See",
+  "lat": 47.8538924,
+  "lon": 15.0447451
+ },
+ {
+  "id": 158,
+  "country": "Австрія",
+  "city": "Leobendorf",
+  "name": "Burg Kreuzenstein",
+  "category": "sight",
+  "status": "want",
+  "info": "екскурсії щогодини, 15 €; поруч ресторан; потяг до Korneuburg, далі автобус",
+  "lat": 48.3791444,
+  "lon": 16.308718
+ },
+ {
+  "id": 159,
+  "country": "Австрія",
+  "city": "Reichenau an der Rax",
+  "name": "Schlossgärtnerei Wartholz",
+  "category": "cafe",
+  "status": "want",
+  "info": "кафе в горах; потяг до Payerbach-Reichenau, далі автобус",
+  "lat": 47.7001852,
+  "lon": 15.8268846
+ },
+ {
+  "id": 160,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "TAKI SUSHI – Schottentor",
+  "category": "food"
+ },
+ {
+  "id": 161,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Hauptbücherei am Gürtel",
+  "category": "work",
+  "lat": 48.2031438,
+  "lon": 16.3373196
+ },
+ {
+  "id": 162,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "TU Wien Bibliothek",
+  "category": "work",
+  "lat": 48.1995071,
+  "lon": 16.3676338
+ },
+ {
+  "id": 163,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Vogel Kaffee",
+  "category": "cafe",
+  "check": "на карті є «Vogel» на Bruno-Marek-Allee, імовірно він",
+  "lat": 48.2252034,
+  "lon": 16.393207,
+  "approx": true
+ },
+ {
+  "id": 164,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Le Brunch",
+  "category": "cafe",
+  "lat": 48.237616,
+  "lon": 16.3784824
+ },
+ {
+  "id": 165,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Vienna City Library",
+  "category": "work",
+  "lat": 48.2114531,
+  "lon": 16.3576614
+ },
+ {
+  "id": 166,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Österreichische Nationalbibliothek",
+  "category": "work",
+  "comment": "нац бібліотека. квиток на день 4 євро",
+  "info": "зі скриншота: парадна зала Prunksaal",
+  "address": "Josefsplatz 1",
+  "lat": 48.205376,
+  "lon": 16.3652818
+ },
+ {
+  "id": 167,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Broff",
+  "category": "food",
+  "comment": "soup in a cup"
+ },
+ {
+  "id": 168,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Brunnenmarkt",
+  "category": "shop",
+  "comment": "head toward ypyplatz. великий вибір овочів фруктів труецьких штук",
+  "lat": 48.2110967,
+  "lon": 16.3359792
+ },
+ {
+  "id": 169,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Yan Asia Imbiss",
+  "category": "food",
+  "lat": 48.2360836,
+  "lon": 16.3890073
+ },
+ {
+  "id": 170,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Noodle Haus",
+  "category": "food"
+ },
+ {
+  "id": 171,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Mei Shi - Shop&Eat 1060",
+  "category": "food",
+  "comment": "залишки віддають по 1,5 євро",
+  "address": "1060 Wien"
+ },
+ {
+  "id": 172,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "P+R Spittelau",
+  "category": "other",
+  "info": "паркінг",
+  "lat": 48.2348306,
+  "lon": 16.3608498
+ },
+ {
+  "id": 173,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "SLY & ARNY",
+  "category": "food",
+  "lat": 48.2185663,
+  "lon": 16.3569847
+ },
+ {
+  "id": 174,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "FH Technikum Wien",
+  "category": "work",
+  "comment": "Уні",
+  "lat": 48.2391664,
+  "lon": 16.3774409
+ },
+ {
+  "id": 175,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Der Wiener Deewan",
+  "category": "food",
+  "comment": "Платиш стільки скільки вважаєш за потрібне",
+  "lat": 48.2170777,
+  "lon": 16.3627275
+ },
+ {
+  "id": 176,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Bep Viet",
+  "category": "food",
+  "lat": 48.1962325,
+  "lon": 16.3677282
+ },
+ {
+  "id": 177,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Leo's Sausage Stand",
+  "category": "food",
+  "comment": "бутерброди хот доги",
+  "lat": 48.2319169,
+  "lon": 16.3543251
+ },
+ {
+  "id": 178,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Buffet Trzesniewski",
+  "category": "food",
+  "address": "Dorotheergasse",
+  "lat": 48.2080281,
+  "lon": 16.3701887
+ },
+ {
+  "id": 179,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Four Beans Café 1020",
+  "category": "cafe",
+  "address": "1020 Wien",
+  "lat": 48.2203055,
+  "lon": 16.3985422
+ },
+ {
+  "id": 180,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Liliputbahn im Prater",
+  "category": "fun",
+  "status": "want",
+  "info": "6 € туди й назад, 20 хвилин, кожні 15 хвилин",
+  "lat": 48.2158029,
+  "lon": 16.3967158
+ },
+ {
+  "id": 181,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Prater",
+  "category": "fun",
+  "status": "want",
+  "info": "з безкоштовною карткою Vorteilsclub Wien щопонеділка (крім свят) знижки або 1+1",
+  "lat": 48.1916511,
+  "lon": 16.4433297
+ },
+ {
+  "id": 182,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "MuseumsQuartier",
+  "category": "sight",
+  "status": "want",
+  "info": "безкоштовно",
+  "lat": 48.2031934,
+  "lon": 16.3593419
+ },
+ {
+  "id": 183,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "MQ Libelle",
+  "category": "sight",
+  "status": "want",
+  "info": "панорамна тераса, безкоштовно",
+  "lat": 48.2026294,
+  "lon": 16.3593006
+ },
+ {
+  "id": 184,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Karlskirche",
+  "category": "sight",
+  "status": "want",
+  "info": "на скриншоті: безкоштовно після 18:00",
+  "lat": 48.1982785,
+  "lon": 16.3718951
+ },
+ {
+  "id": 185,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Belvedere",
+  "category": "museum",
+  "status": "want",
+  "info": "сади безкоштовні",
+  "lat": 48.1939172,
+  "lon": 16.3804024
+ },
+ {
+  "id": 186,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Albertina",
+  "category": "museum",
+  "status": "want",
+  "lat": 48.2046365,
+  "lon": 16.3682605
+ },
+ {
+  "id": 187,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Naturhistorisches Museum",
+  "category": "museum",
+  "status": "want",
+  "lat": 48.2052692,
+  "lon": 16.3597554
+ },
+ {
+  "id": 188,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Kunsthistorisches Museum",
+  "category": "museum",
+  "status": "want",
+  "lat": 48.2037395,
+  "lon": 16.3617819
+ },
+ {
+  "id": 189,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Wien Museum",
+  "category": "museum",
+  "status": "want",
+  "info": "безкоштовно; тераса з видом на Karlskirche",
+  "lat": 48.1992128,
+  "lon": 16.3730689
+ },
+ {
+  "id": 190,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Haus der Geschichte Österreich",
+  "category": "museum",
+  "status": "want",
+  "info": "на скриншоті: безкоштовно по четвергах 18-20",
+  "lat": 48.2050636,
+  "lon": 16.3648431
+ },
+ {
+  "id": 191,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Ernst Fuchs Museum",
+  "category": "museum",
+  "status": "want",
+  "info": "вілла Отто Вагнера, вхід 14 €",
+  "lat": 48.2098481,
+  "lon": 16.2559656
+ },
+ {
+  "id": 192,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Cosmotheca",
+  "category": "shop",
+  "status": "want",
+  "info": "власні парфуми за тестом особистості"
+ },
+ {
+  "id": 193,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Photoautomat Arsenal",
+  "category": "fun",
+  "status": "want",
+  "info": "вінтажна фотобудка",
+  "address": "Arsenal Objekt 19A, 1030",
+  "lat": 48.1823447,
+  "lon": 16.3927104,
+  "approx": true
+ },
+ {
+  "id": 194,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Third Man Tour",
+  "category": "fun",
+  "status": "want",
+  "info": "екскурсія каналізацією, травень-жовтень, англійською та німецькою",
+  "lat": 48.2008806,
+  "lon": 16.3679457,
+  "approx": true
+ },
+ {
+  "id": 195,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Церква Святої Варвари",
+  "category": "food",
+  "status": "want",
+  "info": "благодійні обіди 12:00-16:00, українська кухня",
+  "address": "Postgasse 8a, 1010",
+  "check": "дні тижня на скриншоті не вказані",
+  "lat": 48.209643,
+  "lon": 16.3791489
+ },
+ {
+  "id": 196,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Schönbrunner Bad",
+  "category": "beach",
+  "status": "want",
+  "info": "20 € за день або з абонементом myClubs",
+  "lat": 48.1792659,
+  "lon": 16.3150706
+ },
+ {
+  "id": 197,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "ZWEITKLEID7",
+  "category": "shop",
+  "status": "want",
+  "info": "вінтаж, 7/10, трохи дорого",
+  "address": "Hermanngasse 13, 1070",
+  "lat": 48.2015814,
+  "lon": 16.3468463
+ },
+ {
+  "id": 198,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Carla Mittersteig",
+  "category": "shop",
+  "status": "want",
+  "info": "секонд: книжки, меблі, одяг, 8/10",
+  "address": "Mittersteig 10, 1050",
+  "lat": 48.1920659,
+  "lon": 16.362176
+ },
+ {
+  "id": 199,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Retroschatz",
+  "category": "shop",
+  "status": "want",
+  "info": "секонд, 7,5/10",
+  "address": "Neubaugasse 69, 1070",
+  "lat": 48.204355,
+  "lon": 16.3488152
+ },
+ {
+  "id": 200,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Parlament",
+  "category": "sight",
+  "status": "want",
+  "info": "безкоштовні екскурсії з реєстрацією на parlament.gv.at, потрібен оригінал документа; нд вихідний; ресторан Kelsen",
+  "lat": 48.208087,
+  "lon": 16.3584649
+ },
+ {
+  "id": 201,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Buxbaum",
+  "category": "food",
+  "status": "want",
+  "info": "шніцель; ресторан у внутрішньому дворі Heiligenkreuzerhof",
+  "address": "Grashofgasse 3, 1010",
+  "lat": 48.2098925,
+  "lon": 16.3764341
+ },
+ {
+  "id": 202,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "IKEA Westbahnhof Rooftop",
+  "category": "sight",
+  "status": "want",
+  "info": "дах, безкоштовно, можна зі своєю їжею; пн-сб 9:30-22:00",
+  "address": "Europaplatz 1, 1150",
+  "lat": 48.1956694,
+  "lon": 16.3376841
+ },
+ {
+  "id": 203,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Schloss Schönbrunn",
+  "category": "sight",
+  "status": "want",
+  "info": "сади безкоштовні",
+  "lat": 48.1849894,
+  "lon": 16.3115684
+ },
+ {
+  "id": 204,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Römische Ruine",
+  "category": "sight",
+  "status": "want",
+  "info": "у парку Шенбрунн",
+  "address": "Schönbrunn Park, 1130",
+  "lat": 48.1807855,
+  "lon": 16.313168
+ },
+ {
+  "id": 205,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Alles Wurscht",
+  "category": "food",
+  "status": "want",
+  "info": "Würstelstand, спробувати Käsekrainer",
+  "lat": 48.2143208,
+  "lon": 16.3667367
+ },
+ {
+  "id": 206,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Hofburg / Sisi Museum",
+  "category": "museum",
+  "status": "want",
+  "lat": 48.2076988,
+  "lon": 16.3656104
+ },
+ {
+  "id": 207,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Justizpalast",
+  "category": "sight",
+  "status": "want",
+  "info": "безкоштовно, до 25 людей на годину",
+  "lat": 48.2064421,
+  "lon": 16.3572157
+ },
+ {
+  "id": 208,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Ferstel Passage",
+  "category": "sight",
+  "status": "want",
+  "info": "безкоштовно",
+  "lat": 48.2109992,
+  "lon": 16.3653782
+ },
+ {
+  "id": 209,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Palais Kinsky",
+  "category": "sight",
+  "status": "want",
+  "info": "безкоштовно",
+  "lat": 48.2115395,
+  "lon": 16.3636267
+ },
+ {
+  "id": 210,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Peterskirche",
+  "category": "sight",
+  "status": "want",
+  "info": "безкоштовно",
+  "lat": 48.2094369,
+  "lon": 16.3700108
+ },
+ {
+  "id": 211,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "GEMMA Vienna City Market",
+  "category": "fun",
+  "status": "want",
+  "info": "малювання, побачення до 10 €; ср-нд 14-22",
+  "address": "Bauernmarkt 21, 1010",
+  "lat": 48.2112422,
+  "lon": 16.3740414
+ },
+ {
+  "id": 212,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Onyx Restaurant",
+  "category": "food",
+  "status": "want",
+  "info": "вид на собор Святого Стефана",
+  "lat": 48.2083413,
+  "lon": 16.3717776
+ },
+ {
+  "id": 213,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Галявина над Höhenstraße",
+  "category": "nature",
+  "status": "want",
+  "info": "захід сонця, пікнік; автобус 38A до Krapfenwaldgasse, далі 5-10 хвилин пішки",
+  "address": "Kahlenberg",
+  "lat": 48.2637182,
+  "lon": 16.3366757,
+  "approx": true
+ },
+ {
+  "id": 214,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Setagayapark",
+  "category": "nature",
+  "status": "want",
+  "info": "японський сад, гарно восени",
+  "address": "Gallmeyergasse 4, 1190",
+  "lat": 48.2455607,
+  "lon": 16.3566102
+ },
+ {
+  "id": 215,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Burggarten",
+  "category": "nature",
+  "status": "want",
+  "info": "пікніки від @sil_wien, сезонно",
+  "lat": 48.2043836,
+  "lon": 16.3659316
+ },
+ {
+  "id": 216,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Khachapuri Georgian Cuisine",
+  "category": "food",
+  "status": "want",
+  "info": "грузинська кухня",
+  "address": "Maysedergasse 2, 1010",
+  "lat": 48.2043804,
+  "lon": 16.3699853
+ },
+ {
+  "id": 217,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Kenny's",
+  "category": "sweets",
+  "status": "want",
+  "info": "Waffle Bowl за 5 €",
+  "check": "адреси на скриншоті немає",
+  "lat": 48.2421587,
+  "lon": 16.4383725
+ },
+ {
+  "id": 218,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Günay",
+  "category": "food",
+  "status": "want",
+  "info": "сніданок «усе включено» 15,90 €",
+  "address": "Keplerplatz 15, 1100",
+  "lat": 48.1782092,
+  "lon": 16.3767901
+ },
+ {
+  "id": 219,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Lavanta Pizza-Kebap",
+  "category": "food",
+  "status": "want",
+  "info": "дьонер, біля станції Krieau",
+  "lat": 48.2178765,
+  "lon": 16.4128012
+ },
+ {
+  "id": 220,
+  "country": "Австрія",
+  "city": "Wien",
+  "name": "Reumannplatz",
+  "category": "sight",
+  "lat": 48.1749578,
+  "lon": 16.3779017
+ },
+ {
+  "id": 221,
+  "country": "Польща",
+  "city": "Wrocław",
+  "name": "Cerkiew polowa Narodzenia Bogurodzicy",
+  "category": "sight",
+  "check": "місто не вказане, Вроцлав лише припущення"
+ }
+]

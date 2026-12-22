@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#1f4d43">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Places to go">
+<title>Places to go</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1 id="guestTitle"></h1>
+  <div class="bar">
+    <input id="q" type="search" placeholder="Місто, заклад або «морозиво»" aria-label="Пошук" autocomplete="off">
+    <button id="add" class="primary" aria-label="Додати місце">+</button>
+  </div>
+  <div id="cities" class="chips" aria-label="Міста"></div>
+  <div class="filters">
+    <select id="cat" aria-label="Тип"></select>
+    <select id="status" aria-label="Статус"></select>
+    <button id="toggle">Список</button>
+    <button id="share">Поділитися</button>
+  </div>
+</header>
+<main>
+  <div id="map" aria-label="Карта"></div>
+  <section id="panel"><p id="count" role="status"></p><ul id="list"></ul>
+    <footer><button id="export">Зберегти копію</button> <label class="btn">Відновити з копії<input id="import" type="file" accept="application/json" hidden></label></footer>
+  </section>
+</main>
+<dialog id="dlg"><form id="form">
+  <h2 id="dlgTitle"></h2>
+  <label>Назва<input name="name" required></label>
+  <label>Місто<input name="city" required list="cityList"></label><datalist id="cityList"></datalist>
+  <label>Країна<input name="country" required list="countryList"></label><datalist id="countryList"></datalist>
+  <label>Тип<select name="category"></select></label>
+  <label>Статус<select name="status"></select></label>
+  <label>Мій коментар<textarea name="comment" rows="3"></textarea></label>
+  <label class="check"><input type="checkbox" name="here"> Поставити мітку в центрі карти</label>
+  <div class="actions"><button type="button" id="del">Видалити</button><button type="button" id="cancel">Скасувати</button><button class="primary">Зберегти</button></div>
+</form></dialog>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin></script>
+<script src="app.js"></script>
+</body>
+</html>

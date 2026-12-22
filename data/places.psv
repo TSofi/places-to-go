@@ -1,0 +1,222 @@
+country|city|name|category|status|comment|info|address|check
+Україна|Київ|Fenix|food|||||
+Україна|Київ|Talkies|bar||коктейлі|||
+Україна|Київ|11 Mirrors|bar|||||
+Україна|Київ|Fullbar|bar||на Мечникова||вул. Мечникова|
+Україна|Київ|Квартира 54|food|||||
+Україна|Київ|Mimosa Brooklyn Burger|food|||||
+Україна|Київ|Rojo Ojo|food||мексиканська кухня, коктейлі|||
+Україна|Київ|Будинок великого дива|food||подача|||
+Україна|Київ|With love|food|||||
+Україна|Київ|Косатка|food||бургери|||
+Україна|Київ|Бургер Ніша|food|||||
+Україна|Київ|BGRN|food||секретна тераса|||
+Україна|Київ|Ahub|work||коворкінг|||
+Україна|Київ|The Sinners|bar||bar|||
+Україна|Одеса|Laguna Beach|beach|||||
+Україна|Одеса|Monika pinza pasta bar|food|||||
+Україна|Одеса|Чорноморка Аркадія|food||||Аркадія|
+Україна|Одеса|M1 Club Hotel|hotel|||||
+Україна|Львів|Ahub|work||коворкинг|||
+Україна|Львів|Hush|bar||kokteil-bar||вул. Староєврейська 5|
+Україна|Кривий Ріг|Grace|food||лакшкри стайл. Сердземноморська плюс паста|||
+Польща|Wrocław|Konspira|food|been|polska kuchnia, styl PRL-u класно. трошки дорогувато але смачно.|||
+Польща|Wrocław|Chłeboteka|sweets|been|выпечка (не особо вкусно)|||
+Польща|Wrocław|Bento Cake & Kawa|sweets||чизкейк отмачивает в шоколаде и подают как мороженое|||
+Польща|Wrocław|Culto|food||классное меню и можно столик зарезервировать|https://www.culto.pl/||
+Польща|Wrocław|Czarna Magia Cafe & Bistro|cafe||огромный выбор необычного кофе и чая, а дворик этого места - словно привет из Италии|Instagram: @czarnamagiacafe||
+Польща|Wrocław|Concordia Taste|bar||бар, гарний вид (заходишь ідеш до ліфту і 5 поверх і це як тарас)|||
+Польща|Wrocław|VaffaNapoli|food|want|pizza (4,7 р) не перевіряла|||
+Польща|Wrocław|ReBro|food|want|стейки, бургери не перевіряла|||
+Польща|Wrocław|Pizza Si|food|want|(4,7 р) нп|||
+Польща|Wrocław|Cukiernia GiGi|sweets|want|випічка, lody нп|||
+Польща|Wrocław|BubbleLove|sweets|want|випічка. нп|||
+Польща|Wrocław|Candy Bar|sweets|want|нп|||
+Польща|Wrocław|Meistersztyk|sweets||lody|||
+Польща|Wrocław|Krasnolód|sweets||lody|||
+Польща|Wrocław|Mollinari|sweets||lody|||
+Польща|Wrocław|Piekarnia Sąsiedzi|cafe||śniadania, tanio|||
+Польща|Wrocław|Campo|food|want|стейки нп.|||
+Польща|Wrocław|Bułka z masłem|food|been|смачно|||
+Польща|Wrocław|Charlotte|cafe||свежая выпечка|||
+Польща|Wrocław|Szajnochy 11|food|been|sushi (осстаніц раз була 2 роки назад отруїлась до цього було класно)||ul. Karola Szajnochy 11|
+Польща|Wrocław|Oliwa i ogień|food|been|4,4 pizza, pasta - обожнюю|||
+Польща|Wrocław|Petit by Herman|cafe||Śniadania + serniczki мягкие||ul. Sienkiewicza 30d|
+Польща|Wrocław|Poko Bakery|sweets|been|не сподобалося|||
+Польща|Wrocław|Cafe Berg|cafe||kawka z widokiem na Odrę|||
+Польща|Wrocław|Kwiaty Kawy i Inne|cafe||Café gdzie dużo kwatów|||
+Польща|Wrocław|plac Kościuszki 12|cafe||branch||plac Kościuszki 12|назва закладу невідома, є тільки адреса; branch = brunch?
+Польща|Wrocław|Salvador|bar||Środa: happy hour, 17-20 - Drink 2+1. Czwartek 17-20 1 20% dla studentów||ul. Karola Szajnochy 1-5|
+Польща|Wrocław|Forma Płynna|beach||Beach bar. Alko, Jedzonko, PubQuizy, Obok Siatkówka|||
+Польща|Wrocław|Odrapany|beach||Beach bar. Muzyka Techno, Alko, Jedzonko|||
+Польща|Wrocław|ZaZoo|beach||Beach club|||
+Польща|Wrocław|Wehikuł Czasu|fun||Escape room|||
+Польща|Wrocław|Zagrywki|fun||miejsce na wypad ze znajomymi, zeby pograć w mini golfa|||
+Польща|Wrocław|Sky Tower|sight||вид на Вроцлав білет купувати онлайн 20 зл|||
+Польща|Wrocław|Moonstreet|fun||Escape room na ulicy|||
+Польща|Wrocław|Muzeum Iluzji|museum|been|прикольно просто пойти отвлектись не прям вау||Staromłyńska 4|
+Польща|Wrocław|Nocny Targ|food||||Tęczowa 65|
+Польща|Wrocław|Targowisko Młyn|shop||ринок всього|||
+Польща|Wrocław|War zone|fun||можно стрелять настоящим оружием (большой выбор)|||
+Польща|Wrocław|Drewniany mostek wiszący nad Widawą|nature||вбить в гугл карту - просто место где мост деревянный старый над речкой.|||
+Польща|Wrocław|Podziemia klasztoru Sióstr Szkolnych de Notre Dame|sight||zobaczyć pozostałości zamku książęcego z XIII wieku (free wejście)|||
+Польща|Wrocław|Tarczyński Arena|sight||Taras widokowy - możliwość free wejścia na trybune D stadionu|||
+Польща|Szklarska Poręba|Szklarska Poręba|nature||góry (115 km od Wr)|||
+Польща|Wałbrzych|Zamek Książ|sight||75 km of Wr|||
+Польща|Kraków|Tag Cocktail Bar|bar|||||
+Польща|Kraków|Dobro&Dobro Cafe|cafe||власники українці|||
+Польща|Kraków|Dragon Tail|food|||||
+Польща|Lublin|Dirty Joe|food||фастфуд багато сиру|||
+Польща|Lublin|Queen Mama|food||pasta|||
+Польща|Łódź|W bańce|hotel||куполи в лісі|||ліс біля міста, точне місце перевірити
+Польща|Warszawa|Loreta Bar|bar|||||
+Польща|Warszawa|Burakowska 14|sight||фри вход на крышу красивый вид можно фотографироваться.||ul. Burakowska 14|
+Польща|Warszawa|Raffles Europejski Warsaw|hotel|||||
+Польща|Warszawa|Dock19 by Gessler|food|||||
+Польща|Warszawa|Galeria Młociny|shop||cheep clothes primark|||
+Польща|Warszawa|Biblioteka Uniwersytecka w Warszawie|work||||Dobra 56/66|
+Польща|Warszawa|Ogród Biblioteki Uniwersyteckiej|nature||||Dobra 56/66|у нотатці адреса Dobra 56/55
+Польща|Warszawa|Bazar Olimpia|shop||opt, дешёвые цены|||
+Польща|Warszawa|Varso Tower|work||koworking||Chmielna 69|
+Польща|Warszawa|Patio|cafe||kawiarnia||Piwna 40/42|
+Польща|Warszawa|Cava|cafe||kofe||Nowy Świat 30|
+Польща|Warszawa|Concept 13|food||restaurant|||
+Польща|Warszawa|Flaming & Co|food||restaurant|||
+Польща|Warszawa|Lulu Bar|bar|||||
+Польща|Warszawa|Paloma Inn|food||restaurant|||
+Польща|Warszawa|Floor No 2|food||restaurant|||
+Польща|Warszawa|Polska Różana|food||restaurant|||
+Польща|Warszawa|Restauracja J|food||breakfast|||
+Польща|Warszawa|Być może|cafe||breakfast|||
+Польща|Warszawa|Piano Bar|bar|||||
+Польща|Warszawa|SLA|bar||bar|||
+Польща|Warszawa|The Roof|bar||bar|||
+Польща|Warszawa|Nest Cafe|cafe|||||
+Польща|Warszawa|Łazienki Królewskie|nature|||||
+Польща|Warszawa|Park Szczęśliwicki|nature|||||
+Польща|Warszawa|Hangar 646|fun||Airo trampolin park|||
+Польща|Warszawa|Cybermachina|bar||Club|||
+Польща|Warszawa|Ескобар|bar|avoid|Не варто ідти|||точного місця немає
+Польща|Warszawa|каіф_евентс|fun|avoid|Не варто ідти|||події, без адреси
+Польща|Warszawa|тусовки від «наші люди»|fun|avoid|Не варто ідти|||події, без адреси
+Польща|Warszawa|Myata|bar|avoid|Не варто ідти (рос. франшиза)|||
+Польща|Gdańsk|Plenum Cafe|cafe|||||
+Польща|Łeba|Wydma Łącka|nature||пустиня, вище Ґдині|||
+Польща|Łeba|Ruchome piaski|nature||недалеко від Ґдині, вище|||Wydma Łącka є частиною цих дюн: обʼєднати?
+Польща|Lądek-Zdrój|Lądek-Zdrój|nature||góry (біля Чехії, під вроцлавом)|||
+Польща|Milicz|Dolina Baryczy|nature|||||
+Польща|Stradomia Dolna|Arboretum Leśne im. Stefana Białoboka|nature|want||зі скриншота TikTok||
+Польща|Kudowa-Zdrój|Szczeliniec Wielki|nature|want||Góry Stołowe||
+Чехія|Adršpach|Adršpašské skály|nature||||Skalne Miasto|у нотатці стоїть під Польщею, але це Чехія
+Чехія|Praha|Pivovar Národní|food|want||національна чеська кухня, «must visit»; 200-600 Kč||
+Чехія|Praha|Секретний бар із психологічним тестом|bar|want||без меню: напій підбирають за психологічним тестом||назви на скриншоті немає
+Словаччина|Bratislava|Alpaca Cafe|cafe|want||кафе з альпаками||
+Німеччина|Wernigerode|Wernigerode|nature|||||
+Німеччина|Nienhagen|Gespensterwald|nature|||||
+Німеччина|Spreewald|Spreewald|nature||Spree forest|||
+Німеччина|Bad Schandau|Schrammsteinaussicht|nature|||||
+Німеччина|München|Asamkirche|sight|want||каплиця XVIII століття||
+Болгарія|Sunny Beach|Sunny Beach|beach||busses: diesbus.com|||
+Франція|Paris|Le Jardin du Petit Palais|cafe||Café - Restaurant|||
+Угорщина|Budapest|Café Astoria|cafe||ulica Kossuth Laios u. 19||Kossuth Lajos u. 19|у нотатці під Amsterdam, але це адреса в Будапешті
+Швейцарія|Montreux|Montreux|sight||Монтре|||
+Швейцарія|Genève|Beau Coffee|cafe||Coffee/ matcha|||
+Швейцарія|Genève|Mame|cafe||Coffee/ matcha|||
+Швейцарія|Genève|My Little Cup|cafe||Coffee/ matcha|||
+Швейцарія|Genève|Oh Martine|cafe||Coffee/ matcha|||
+Швейцарія|Genève|Pages & Sips|cafe||Coffee/ matcha|||
+Швейцарія|Genève|La Bastide|cafe||Coffee/ matcha|||
+Швейцарія|Genève|Les Petites Artisanes|cafe||Coffee/ matcha|||
+Швейцарія|Genève|Le Loti|food|||||
+Швейцарія|Genève|Bleu Nuit|food|||||
+Швейцарія|Genève|Bombar|food|||||
+Швейцарія|Genève|Four Seasons|food||breakfast & lunch|||
+Швейцарія|Genève|Izumi|food|||||
+Швейцарія|Genève|Inda Bar|food|||||
+Швейцарія|Genève|Sauvage|food|||||
+Швейцарія|Genève|Lou One Windows|food|||||
+Швейцарія|Genève|Kakinuma|food|||||
+Італія|Milano|PiZ|food||🍕|||
+Італія|Milano|Panzerotti Luini|food||🍕|||
+Італія|Milano|Hygge|cafe||brunch|||
+Італія|Milano|Gelateria Romana|sweets||🍦|||
+Італія|Milano|Artico Gelateria|sweets||🍦|||
+Італія|Milano|Venchi Cioccolato e Gelato|sweets||🍦|||кілька точок у місті
+Італія|Milano|Martini Bar by D&G|bar|||||
+Італія|Milano|LùBar|bar|||||
+Італія|Milano|Ceresio 7|food|||||
+Італія|Milano|Gattopardo|club||club|||
+Італія|Tarvisio|Tarvisio|nature||⛰️|||
+Греція|Mykonos|Nammos Mykonos|beach||beach,gastronomy, events|||
+Ісландія|Reykjavík|Sky Lagoon|fun|||||
+Австрія|Ehrwald|Drachensee|nature||hike|||
+Австрія|Reutte|Plansee|nature||hike|||
+Австрія|Ehrwald|Almsee, Ehrwalder Alm|nature||hike|||Almsee також є у Верхній Австрії: яке з двох?
+Австрія|Biberwier|Blindsee|nature|want||лавка з видом 10/10||
+Австрія|Sankt Johann im Pongau|Liechtensteinklamm|nature|want||ущелина з гвинтовими сходами||
+Австрія|Admont|Gesäuseeingang|nature||||вʼїзд у Nationalpark Gesäuse|
+Австрія|Lunz am See|Seebad|beach||||Lunzer See|
+Австрія|Leobendorf|Burg Kreuzenstein|sight|want||екскурсії щогодини, 15 €; поруч ресторан; потяг до Korneuburg, далі автобус||
+Австрія|Reichenau an der Rax|Schlossgärtnerei Wartholz|cafe|want||кафе в горах; потяг до Payerbach-Reichenau, далі автобус||
+Австрія|Wien|TAKI SUSHI – Schottentor|food|||||
+Австрія|Wien|Hauptbücherei am Gürtel|work|||||
+Австрія|Wien|TU Wien Bibliothek|work|||||
+Австрія|Wien|Vogel Kaffee|cafe|||||
+Австрія|Wien|Le Brunch|cafe|||||
+Австрія|Wien|Vienna City Library|work|||||
+Австрія|Wien|Österreichische Nationalbibliothek|work||нац бібліотека. квиток на день 4 євро|зі скриншота: парадна зала Prunksaal|Josefsplatz 1|
+Австрія|Wien|Broff|food||soup in a cup|||
+Австрія|Wien|Brunnenmarkt|shop||head toward ypyplatz. великий вибір овочів фруктів труецьких штук|||
+Австрія|Wien|Yan Asia Imbiss|food|||||
+Австрія|Wien|Noodle Haus|food|||||
+Австрія|Wien|Mei Shi - Shop&Eat 1060|food||залишки віддають по 1,5 євро||1060 Wien|
+Австрія|Wien|P+R Spittelau|other|||паркінг||
+Австрія|Wien|SLY & ARNY|food|||||
+Австрія|Wien|FH Technikum Wien|work||Уні|||
+Австрія|Wien|Der Wiener Deewan|food||Платиш стільки скільки вважаєш за потрібне|||
+Австрія|Wien|Bep Viet|food|||||
+Австрія|Wien|Leo's Sausage Stand|food||бутерброди хот доги|||
+Австрія|Wien|Buffet Trzesniewski|food||||Dorotheergasse|
+Австрія|Wien|Four Beans Café 1020|cafe||||1020 Wien|
+Австрія|Wien|Liliputbahn im Prater|fun|want||6 € туди й назад, 20 хвилин, кожні 15 хвилин||
+Австрія|Wien|Prater|fun|want||з безкоштовною карткою Vorteilsclub Wien щопонеділка (крім свят) знижки або 1+1||
+Австрія|Wien|MuseumsQuartier|sight|want||безкоштовно||
+Австрія|Wien|MQ Libelle|sight|want||панорамна тераса, безкоштовно||
+Австрія|Wien|Karlskirche|sight|want||на скриншоті: безкоштовно після 18:00||
+Австрія|Wien|Belvedere|museum|want||сади безкоштовні||
+Австрія|Wien|Albertina|museum|want||||
+Австрія|Wien|Naturhistorisches Museum|museum|want||||
+Австрія|Wien|Kunsthistorisches Museum|museum|want||||
+Австрія|Wien|Wien Museum|museum|want||безкоштовно; тераса з видом на Karlskirche||
+Австрія|Wien|Haus der Geschichte Österreich|museum|want||на скриншоті: безкоштовно по четвергах 18-20||
+Австрія|Wien|Ernst Fuchs Museum|museum|want||вілла Отто Вагнера, вхід 14 €||
+Австрія|Wien|Cosmotheca|shop|want||власні парфуми за тестом особистості||
+Австрія|Wien|Photoautomat Arsenal|fun|want||вінтажна фотобудка|Arsenal Objekt 19A, 1030|
+Австрія|Wien|Third Man Tour|fun|want||екскурсія каналізацією, травень-жовтень, англійською та німецькою||
+Австрія|Wien|Церква Святої Варвари|food|want||благодійні обіди 12:00-16:00, українська кухня|Postgasse 8a, 1010|дні тижня на скриншоті не вказані
+Австрія|Wien|Schönbrunner Bad|beach|want||20 € за день або з абонементом myClubs||
+Австрія|Wien|ZWEITKLEID7|shop|want||вінтаж, 7/10, трохи дорого|Hermanngasse 13, 1070|
+Австрія|Wien|Carla Mittersteig|shop|want||секонд: книжки, меблі, одяг, 8/10|Mittersteig 10, 1050|
+Австрія|Wien|Retroschatz|shop|want||секонд, 7,5/10|Neubaugasse 69, 1070|
+Австрія|Wien|Parlament|sight|want||безкоштовні екскурсії з реєстрацією на parlament.gv.at, потрібен оригінал документа; нд вихідний; ресторан Kelsen||
+Австрія|Wien|Buxbaum|food|want||шніцель; ресторан у внутрішньому дворі Heiligenkreuzerhof|Grashofgasse 3, 1010|
+Австрія|Wien|IKEA Westbahnhof Rooftop|sight|want||дах, безкоштовно, можна зі своєю їжею; пн-сб 9:30-22:00|Europaplatz 1, 1150|
+Австрія|Wien|Schloss Schönbrunn|sight|want||сади безкоштовні||
+Австрія|Wien|Römische Ruine|sight|want||у парку Шенбрунн|Schönbrunn Park, 1130|
+Австрія|Wien|Alles Wurscht|food|want||Würstelstand, спробувати Käsekrainer||
+Австрія|Wien|Hofburg / Sisi Museum|museum|want||||
+Австрія|Wien|Justizpalast|sight|want||безкоштовно, до 25 людей на годину||
+Австрія|Wien|Ferstel Passage|sight|want||безкоштовно||
+Австрія|Wien|Palais Kinsky|sight|want||безкоштовно||
+Австрія|Wien|Peterskirche|sight|want||безкоштовно||
+Австрія|Wien|GEMMA Vienna City Market|fun|want||малювання, побачення до 10 €; ср-нд 14-22|Bauernmarkt 21, 1010|
+Австрія|Wien|Onyx Restaurant|food|want||вид на собор Святого Стефана||
+Австрія|Wien|Галявина над Höhenstraße|nature|want||захід сонця, пікнік; автобус 38A до Krapfenwaldgasse, далі 5-10 хвилин пішки|Kahlenberg|
+Австрія|Wien|Setagayapark|nature|want||японський сад, гарно восени|Gallmeyergasse 4, 1190|
+Австрія|Wien|Burggarten|nature|want||пікніки від @sil_wien, сезонно||
+Австрія|Wien|Khachapuri Georgian Cuisine|food|want||грузинська кухня|Maysedergasse 2, 1010|
+Австрія|Wien|Kenny's|sweets|want||Waffle Bowl за 5 €||адреси на скриншоті немає
+Австрія|Wien|Günay|food|want||сніданок «усе включено» 15,90 €|Keplerplatz 15, 1100|
+Австрія|Wien|Lavanta Pizza-Kebap|food|want||дьонер, біля станції Krieau||
+Австрія|Wien|Reumannplatz|sight|||||
+Польща|Wrocław|Cerkiew polowa Narodzenia Bogurodzicy|sight|||||місто не вказане, Вроцлав лише припущення

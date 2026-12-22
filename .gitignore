@@ -1,0 +1,5 @@
+# lookup leftovers; the app only needs data/places.app.json
+data/geocache.json
+data/places.json
+data/places.refined.json
+__pycache__/
