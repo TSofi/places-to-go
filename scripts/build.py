@@ -53,6 +53,7 @@ P[44]["comment"] = "не сподобалось, бо дорого як для �
 for i in (6, 7, 98, 99, 100, 101): del P[i]
 for i in (16, 48, 163): P[i]["check"] = ""   # address confirmed on the web
 P[182]["status"] = "been"
+P[170].update(status="been", comment="дешево і смачно")
 P[195].update(category="useful", check="")
 P[168].update(status="been", comment="не сподобалось: не так уже й дешево, дуже людно й некомфортно, плюс далеко від мене. " + P[168]["comment"])
 P[190]["check"] = "безкоштовний четвер відомий лише зі скриншота"

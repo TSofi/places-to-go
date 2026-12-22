@@ -1765,7 +1765,9 @@
   "city": "Wien",
   "name": "Noodle Haus",
   "category": "food",
+  "status": "been",
   "about": "Китайський ресторан з локшиною.",
+  "comment": "дешево і смачно",
   "address": "Dresdner Straße 38",
   "lat": 48.23853,
   "lon": 16.3773
