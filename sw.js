@@ -1,5 +1,5 @@
 // Network first, always asking the server for a newer copy (GitHub Pages lets browsers keep files for 10 minutes); the cache only serves when offline. Map tiles are not stored.
-const CACHE = 'places-to-go-8';
+const CACHE = 'places-to-go-9';
 const LEAFLET = 'https://unpkg.com/leaflet@1.9.4/dist/leaflet';
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(['./', 'style.css', 'app.js', 'data/places.app.json', 'manifest.webmanifest', 'icon.svg', LEAFLET + '.css', LEAFLET + '.js'].map(u => new Request(u, { cache: 'no-cache' })))).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k.startsWith('places-to-go-') && k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())));
