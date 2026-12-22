@@ -44,7 +44,11 @@
   "country": "Україна",
   "city": "Київ",
   "name": "Квартира 54",
-  "category": "food"
+  "category": "food",
+  "info": "секретний клуб у центрі",
+  "address": "Басейна 1-3/2",
+  "lat": 50.44162,
+  "lon": 30.52127
  },
  {
   "id": 6,
@@ -82,7 +86,11 @@
   "country": "Україна",
   "city": "Київ",
   "name": "With love",
-  "category": "food"
+  "category": "food",
+  "info": "With Love Coffee Space",
+  "address": "Михайлівська 21",
+  "lat": 50.45426,
+  "lon": 30.52093
  },
  {
   "id": 10,
@@ -99,7 +107,10 @@
   "country": "Україна",
   "city": "Київ",
   "name": "Бургер Ніша",
-  "category": "food"
+  "category": "food",
+  "address": "Рейтарська 15а",
+  "lat": 50.45126,
+  "lon": 30.51168
  },
  {
   "id": 12,
@@ -117,7 +128,11 @@
   "city": "Київ",
   "name": "Ahub",
   "category": "work",
-  "comment": "коворкінг"
+  "comment": "коворкінг",
+  "info": "тепер називається Sense Hub, для клієнтів Sense Bank",
+  "address": "Ярославів Вал 7",
+  "lat": 50.44992,
+  "lon": 30.51109
  },
  {
   "id": 14,
@@ -125,14 +140,24 @@
   "city": "Київ",
   "name": "The Sinners",
   "category": "bar",
-  "comment": "bar"
+  "comment": "bar",
+  "info": "прихований бар",
+  "address": "Мечникова 5",
+  "lat": 50.4376,
+  "lon": 30.53014
  },
  {
   "id": 15,
   "country": "Україна",
   "city": "Одеса",
   "name": "Laguna Beach",
-  "category": "beach"
+  "category": "beach",
+  "info": "працює влітку",
+  "address": "Французький бульвар 85/1",
+  "check": "в Одесі кілька «Лагун», імовірно ця",
+  "lat": 46.44553,
+  "lon": 30.76653,
+  "approx": true
  },
  {
   "id": 16,
@@ -171,7 +196,11 @@
   "city": "Львів",
   "name": "Ahub",
   "category": "work",
-  "comment": "коворкинг"
+  "comment": "коворкинг",
+  "info": "тепер називається Sense Hub, для клієнтів Sense Bank",
+  "address": "площа Ринок 26, 4 поверх",
+  "lat": 49.84148,
+  "lon": 24.03044
  },
  {
   "id": 20,
@@ -220,7 +249,11 @@
   "city": "Wrocław",
   "name": "Bento Cake & Kawa",
   "category": "sweets",
-  "comment": "чизкейк отмачивает в шоколаде и подают как мороженое"
+  "comment": "чизкейк отмачивает в шоколаде и подают как мороженое",
+  "info": "можливо, вже зачинено",
+  "address": "Rzeźnicza 34",
+  "lat": 51.11035,
+  "lon": 17.02782
  },
  {
   "id": 25,
@@ -305,7 +338,10 @@
   "name": "BubbleLove",
   "category": "sweets",
   "status": "want",
-  "comment": "випічка. не перевіряла"
+  "comment": "випічка. не перевіряла",
+  "address": "Rynek 51",
+  "lat": 51.11095,
+  "lon": 17.03232
  },
  {
   "id": 33,
@@ -332,7 +368,11 @@
   "city": "Wrocław",
   "name": "Krasnolód",
   "category": "sweets",
-  "comment": "lody"
+  "comment": "lody",
+  "info": "є ще Komuny Paryskiej 10 та інші точки",
+  "address": "Włodkowica 25",
+  "lat": 51.10934,
+  "lon": 17.02327
  },
  {
   "id": 36,
@@ -382,7 +422,8 @@
   "city": "Wrocław",
   "name": "Charlotte",
   "category": "cafe",
-  "comment": "свежая выпечка",
+  "status": "been",
+  "comment": "свежая выпечка; сподобалося",
   "lat": 51.1084796,
   "lon": 17.0260038
  },
@@ -501,7 +542,11 @@
   "city": "Wrocław",
   "name": "Wehikuł Czasu",
   "category": "fun",
-  "comment": "Escape room"
+  "comment": "Escape room",
+  "info": "кімната в Exit19.pl",
+  "address": "Ofiar Oświęcimskich 19",
+  "lat": 51.10834,
+  "lon": 17.03177
  },
  {
   "id": 53,
@@ -529,7 +574,11 @@
   "city": "Wrocław",
   "name": "Moonstreet",
   "category": "fun",
-  "comment": "Escape room na ulicy"
+  "comment": "Escape room na ulicy",
+  "info": "звідси починається гра",
+  "address": "Rynek, біля Pręgierz",
+  "lat": 51.10945,
+  "lon": 17.03269
  },
  {
   "id": 56,
@@ -559,7 +608,11 @@
   "city": "Wrocław",
   "name": "Targowisko Młyn",
   "category": "shop",
-  "comment": "ринок всього"
+  "comment": "ринок всього",
+  "info": "Młyn Sułkowice, щонеділі",
+  "address": "al. Poprzeczna 33",
+  "lat": 51.1419,
+  "lon": 17.08215
  },
  {
   "id": 59,
@@ -577,7 +630,8 @@
   "city": "Wrocław",
   "name": "Drewniany mostek wiszący nad Widawą",
   "category": "nature",
-  "comment": "вбить в гугл карту - просто место где мост деревянный старый над речкой."
+  "comment": "вбить в гугл карту - просто место где мост деревянный старый над речкой.",
+  "info": "міст розібрали, його вже немає"
  },
  {
   "id": 61,
@@ -624,7 +678,10 @@
   "country": "Польща",
   "city": "Kraków",
   "name": "Tag Cocktail Bar",
-  "category": "bar"
+  "category": "bar",
+  "address": "Podwale 7",
+  "lat": 50.06339,
+  "lon": 19.9324
  },
  {
   "id": 66,
@@ -632,7 +689,10 @@
   "city": "Kraków",
   "name": "Dobro&Dobro Cafe",
   "category": "cafe",
-  "comment": "власники українці"
+  "comment": "власники українці",
+  "address": "Starowiślna 78",
+  "lat": 50.05158,
+  "lon": 19.95082
  },
  {
   "id": 67,
@@ -659,7 +719,10 @@
   "city": "Lublin",
   "name": "Queen Mama",
   "category": "food",
-  "comment": "pasta"
+  "comment": "pasta",
+  "address": "Grodzka 16",
+  "lat": 51.24887,
+  "lon": 22.56862
  },
  {
   "id": 70,
@@ -809,7 +872,11 @@
   "country": "Польща",
   "city": "Warszawa",
   "name": "Lulu Bar",
-  "category": "bar"
+  "category": "bar",
+  "info": "схоже, зачинено",
+  "address": "Poznańska 7",
+  "lat": 52.2239,
+  "lon": 21.01234
  },
  {
   "id": 85,
@@ -817,7 +884,11 @@
   "city": "Warszawa",
   "name": "Paloma Inn",
   "category": "food",
-  "comment": "restaurant"
+  "comment": "restaurant",
+  "info": "схоже, зачинено",
+  "address": "Poznańska 21",
+  "lat": 52.22606,
+  "lon": 21.01118
  },
  {
   "id": 86,
@@ -825,7 +896,11 @@
   "city": "Warszawa",
   "name": "Floor No 2",
   "category": "food",
-  "comment": "restaurant"
+  "comment": "restaurant",
+  "info": "у Warsaw Presidential Hotel (колишній Marriott)",
+  "address": "Aleje Jerozolimskie 65/79",
+  "lat": 52.2276,
+  "lon": 21.00426
  },
  {
   "id": 87,
@@ -833,7 +908,11 @@
   "city": "Warszawa",
   "name": "Polska Różana",
   "category": "food",
-  "comment": "restaurant"
+  "comment": "restaurant",
+  "info": "зачинено з червня 2025, переїхали в Konstancin",
+  "address": "Chocimska 7",
+  "lat": 52.2084,
+  "lon": 21.02348
  },
  {
   "id": 88,
@@ -841,7 +920,11 @@
   "city": "Warszawa",
   "name": "Restauracja J",
   "category": "food",
-  "comment": "breakfast"
+  "comment": "breakfast",
+  "info": "Wilanów, вхід з al. Rzeczypospolitej",
+  "address": "Klimczaka 17",
+  "lat": 52.16003,
+  "lon": 21.07318
  },
  {
   "id": 89,
@@ -868,7 +951,11 @@
   "city": "Warszawa",
   "name": "SLA",
   "category": "bar",
-  "comment": "bar"
+  "comment": "bar",
+  "info": "схоже, зачинено",
+  "address": "Świętokrzyska 3",
+  "lat": 52.23694,
+  "lon": 21.01849
  },
  {
   "id": 92,
@@ -876,14 +963,22 @@
   "city": "Warszawa",
   "name": "The Roof",
   "category": "bar",
-  "comment": "bar"
+  "comment": "bar",
+  "info": "The Roof Sky Bar, 21 поверх Crowne Plaza",
+  "address": "Rondo Daszyńskiego 2",
+  "lat": 52.22923,
+  "lon": 20.9845
  },
  {
   "id": 93,
   "country": "Польща",
   "city": "Warszawa",
   "name": "Nest Cafe",
-  "category": "cafe"
+  "category": "cafe",
+  "info": "The Nest; можливо, вже зачинено",
+  "address": "Piękna 49",
+  "lat": 52.22278,
+  "lon": 21.01049
  },
  {
   "id": 94,
@@ -1049,11 +1144,13 @@
   "id": 111,
   "country": "Чехія",
   "city": "Praha",
-  "name": "Секретний бар із психологічним тестом",
+  "name": "AnonymouS Shrink's Office",
   "category": "bar",
   "status": "want",
-  "info": "без меню: напій підбирають за психологічним тестом",
-  "check": "назви на скриншоті немає"
+  "info": "напій підбирають за тестом Роршаха, краще бронювати",
+  "address": "Jungmannova 11",
+  "lat": 50.08035,
+  "lon": 14.42224
  },
  {
   "id": 112,
@@ -1062,7 +1159,10 @@
   "name": "Alpaca Cafe",
   "category": "cafe",
   "status": "want",
-  "info": "кафе з альпаками"
+  "info": "кафе з альпаками, лише за бронюванням у вибрані дні",
+  "address": "Lužná 17",
+  "lat": 48.12958,
+  "lon": 17.1189
  },
  {
   "id": 113,
@@ -1276,7 +1376,10 @@
   "country": "Швейцарія",
   "city": "Genève",
   "name": "Inda Bar",
-  "category": "food"
+  "category": "food",
+  "address": "Rue Henri-Blanvalet 23",
+  "lat": 46.20355,
+  "lon": 6.15918
  },
  {
   "id": 135,
@@ -1292,7 +1395,11 @@
   "country": "Швейцарія",
   "city": "Genève",
   "name": "Lou One Windows",
-  "category": "food"
+  "category": "food",
+  "info": "у Fairmont Grand Hotel",
+  "address": "Quai du Mont-Blanc 19",
+  "lat": 46.2103,
+  "lon": 6.15054
  },
  {
   "id": 137,
@@ -1369,7 +1476,10 @@
   "country": "Італія",
   "city": "Milano",
   "name": "Martini Bar by D&G",
-  "category": "bar"
+  "category": "bar",
+  "address": "Corso Venezia 15",
+  "lat": 45.4683,
+  "lon": 9.1983
  },
  {
   "id": 145,
@@ -1531,7 +1641,11 @@
   "country": "Австрія",
   "city": "Wien",
   "name": "TAKI SUSHI – Schottentor",
-  "category": "food"
+  "category": "food",
+  "address": "Schottentor Passage 11",
+  "lat": 48.21362,
+  "lon": 16.36198,
+  "approx": true
  },
  {
   "id": 161,
@@ -1598,7 +1712,11 @@
   "city": "Wien",
   "name": "Broff",
   "category": "food",
-  "comment": "soup in a cup"
+  "comment": "soup in a cup",
+  "info": "зимовий pop-up до кінця лютого 2027",
+  "address": "Praterstraße 12",
+  "lat": 48.21312,
+  "lon": 16.38166
  },
  {
   "id": 168,
@@ -1624,7 +1742,10 @@
   "country": "Австрія",
   "city": "Wien",
   "name": "Noodle Haus",
-  "category": "food"
+  "category": "food",
+  "address": "Dresdner Straße 38",
+  "lat": 48.23853,
+  "lon": 16.3773
  },
  {
   "id": 171,
@@ -1633,7 +1754,9 @@
   "name": "Mei Shi - Shop&Eat 1060",
   "category": "food",
   "comment": "залишки віддають по 1,5 євро",
-  "address": "1060 Wien"
+  "address": "Mariahilfer Straße 115",
+  "lat": 48.19635,
+  "lon": 16.34315
  },
  {
   "id": 172,
@@ -1849,7 +1972,10 @@
   "name": "Cosmotheca",
   "category": "shop",
   "status": "want",
-  "info": "власні парфуми за тестом особистості"
+  "info": "власні парфуми за тестом особистості",
+  "address": "Herrengasse 21",
+  "lat": 48.2112,
+  "lon": 16.36455
  },
  {
   "id": 193,
