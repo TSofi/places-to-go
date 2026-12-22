@@ -14,6 +14,7 @@ P[163]["check"] = "на карті є «Vogel» на Bruno-Marek-Allee, імов
 P[46].update({k: P[47][k] for k in ("lat","lon","address")}); P[46]["comment"] += ". branch"; del P[47]
 P[103]["name"] = "Wydma Łącka (Ruchome piaski)"; P[103]["comment"] += "; " + P[104]["comment"]; del P[104]
 for o in P.values(): o["comment"] = re.sub(r"\bнп\b\.?", "не перевіряла", o["comment"])
+P[44]["status"] = "avoid"   # Poko Bakery: "не сподобалося"
 keep = ("id","country","city","name","category","status","comment","info","address","check","lat","lon","approx")
 out = [{k: o[k] for k in keep if o.get(k) not in (None, "")} for o in P.values()]
 (d/"places.app.json").write_text(json.dumps(out, ensure_ascii=False, indent=1), "utf-8")

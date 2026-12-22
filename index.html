@@ -18,22 +18,22 @@
 <header>
   <h1 id="guestTitle"></h1>
   <div class="bar">
-    <input id="q" type="search" placeholder="Місто, заклад або «морозиво»" aria-label="Пошук" autocomplete="off">
+    <input id="q" type="search" placeholder="Місто, кава, ice cream…" aria-label="Пошук" autocomplete="off">
     <button id="add" class="primary" aria-label="Додати місце">+</button>
   </div>
-  <div id="cities" class="chips" aria-label="Міста"></div>
   <div class="filters">
     <select id="cat" aria-label="Тип"></select>
     <select id="status" aria-label="Статус"></select>
-    <button id="toggle">Список</button>
-    <button id="share">Поділитися</button>
   </div>
+  <div id="chips" aria-label="Країни та міста"></div>
+  <div class="tools"><div id="crumbs"></div><button id="share">Поділитися</button></div>
 </header>
 <main>
   <div id="map" aria-label="Карта"></div>
   <section id="panel"><p id="count" role="status"></p><ul id="list"></ul>
     <footer><button id="export">Зберегти копію</button> <label class="btn">Відновити з копії<input id="import" type="file" accept="application/json" hidden></label></footer>
   </section>
+  <button id="toggle">☰ Список</button>
 </main>
 <dialog id="dlg"><form id="form">
   <h2 id="dlgTitle"></h2>
